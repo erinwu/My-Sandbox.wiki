@@ -10,9 +10,10 @@ To have an overview of what PHP has to offer with respect to OOP. (approximately
 * Ubuntu OS - https://help.ubuntu.com/community/UsingTheTerminal
 This page provides the information about most-use commands approximately (approximately 1 hour)
 
-* Vi  basic commands - http://www.cs.colostate.edu/helpdocs/vi.html  itineary
-* Git concept – http://book.git-scm.com/1_the_git_object_model.html  (approximately 4 hours)
+* Vi  basic commands - http://www.cs.colostate.edu/helpdocs/vi.html
 
+* Git concept – http://book.git-scm.com/1_the_git_object_model.html  (approximately 4 hours)
 Git stores a snapshot of what all the files in your project look like in this tree structure each time you commit.
+
 * Git tutorial & command description - http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html
 	
