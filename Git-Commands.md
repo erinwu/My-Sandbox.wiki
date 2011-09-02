@@ -9,7 +9,7 @@ $ git config --global user.email you@yourdomain.example.com
 :>git ci –m “… Closes #x”			(GitHut will close Issue x)
 :>git status					(check status again)
 :>git log
- 
+
 :>git fetch 					(on sandbox branch)
 :>git rebase origin/master
 :>git rebase –i origin/master  			(modify to pick or squash,…)
