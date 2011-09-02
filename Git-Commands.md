@@ -1,0 +1,99 @@
+$ ssh developer@coursepark.local    (bluedrop)	
+$ git config --global user.name "Your Name Comes Here"
+$ git config --global user.email you@yourdomain.example.com
+* Feature workflow (always create a new branch to work on)
+:>git checkout –b erin_sandbox			(added -b to create a new branch)
+:>git add .
+:>git status					(check status)
+:>git ci –m “… Closes #x”			(GitHut will close Issue x)
+:>git status					(check status again)
+:>git log
+ 
+:>git fetch 					(on sandbox branch)
+:>git rebase origin/master
+:>git rebase –i origin/master  			(modify to pick or squash,…)
+Difficulities
+
+:>git checkout master
+:>git fetch
+:>git rebase origin/master
+:>git merge erin_sandbox
+:>git log
+:>git push
+
+* Update qa branch (Staging server)
+:>git checkout qa
+:>git fetch
+:>git rebase origin/qa
+:>git merge origin/master
+:>git push
+
+*Conflict on commit:
+:>git status			(to know which file has the conflict)
+(modify the file; added another person’s modify to mine)
+:>git add {fielname}
+:>git status
+:>git rebase –continue  		(continue the previous rebase process)
+:>git push
+
+*Hot fixes on Master and Stable:
+(after file modified and committed on master)
+:>git log 	
+(copy hashnum for the commit)
+:>git checkout stable
+:>git fetch					(update stable branch )
+:>git rebase original/stable			(update stable branch )
+:>git cherry-pick {hashnum}			(only want to move a certain commit to Stable)
+:>git log						(should see the commit to be brought over to Stable)
+:>git push					(push to both Master and Stable)
+
+*Hot fixes on Stable only:
+:>git checkout stable
+(edit the file)
+:>git add.
+:>git ci –m “Addd VERSION file to stable. Closes #x”
+:>git fetch
+:>git rebase origin/master 	 (Oops, wrong branch)
+:>git rebase – abort  		(abort the previous rebase)
+:>git rebase origin/stable
+:>git push
+
+* Updating the Virtual Machine
+:> cd ~/updates
+:> ./update.sh
+
+* update master from github
+:>git pull			(in master branch) 
+
+*create branch/merge branch
+:>git checkout erin_sandbox	
+:>git merge master		(in erin_sandbox branch) 
+*Delete branch
+:> git branch -D erin_sandbox
+
+* add/commit the change
+:> git status
+:> git diff
+:> git add {filename} OR :> git add .	 (add everything)
+:> git commit –m “{put comment here}”
+:> git log (show where the commit is)
+:> git push (push to GitHub)
+
+* Fixing un-committed mistakes
+:> git reset --hard HEAD
+
+*restore uncommitted file
+:> git checkout – {filename}  (restores hello.rb to the version in the index)
+:> git checkout  HEAD {filename}           	 (restore hello.rb to the version in the HEAD revision)
+
+* undo the last commit
+:> git reset --soft HEAD^   
+:> edit
+:> git commit -a -c ORIG_HEAD
+
+* Update my working directory (update all branches)
+:> cd ~/sites/coursepark/scripts/git
+:>git stash
+:>git update
+:>git stash apply
+:>git stash drop
