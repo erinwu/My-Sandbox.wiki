@@ -3,3 +3,4 @@
 - VPN: vpn.bluedrop.com (erin.wu)
 - ubuntu on VM: (developer)
 - C:\WINDOWS\system32\drivers\etc\hosts
+- Eclipse PDT: http://wiki.eclipse.org/PDT/Installation#From_Update_Site_2
