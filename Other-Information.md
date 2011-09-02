@@ -1,0 +1,5 @@
+- https://openair.com/index.pl (Bluedrop Performance Learning)(Erin.Wu)
+- http://iso.bluedrop.com/ (bluedrop\erin.wu)
+- VPN: vpn.bluedrop.com (erin.wu)
+- ubuntu on VM: (developer)
+- C:\WINDOWS\system32\drivers\etc\hosts
