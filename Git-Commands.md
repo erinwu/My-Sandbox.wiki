@@ -1,14 +1,21 @@
 -$ ssh developer@coursepark.local    (bluedrop)
+
 -$ git config --global user.name "Your Name Comes Here"
+
 -$ git config --global user.email you@yourdomain.example.com
 
-#Feature workflow (always create a new branch to work on)
--:>git checkout –b erin_sandbox			(added -b to create a new branch)
--:>git add .
--:>git status					(check status)
--:>git ci –m “… Closes #x”			(GitHut will close Issue x)
--:>git status					(check status again)
--:>git log
+##Feature workflow (always create a new branch to work on)
+:>git checkout –b erin_sandbox			(added -b to create a new branch)
+
+:>git add .
+
+:>git status					(check status)
+
+:>git ci –m “… Closes #x”			(GitHut will close Issue x)
+
+:>git status					(check status again)
+
+:>git log
 
 :>git fetch 					(on sandbox branch)
 :>git rebase origin/master
