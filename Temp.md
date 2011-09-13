@@ -1,7 +1,8 @@
 * Create isBlueDropEmp method: 
 if (from certain IPs for IP) || (IsLogin & primary email addresses end with @bluedrop.com)
 * Apply isBlueDropEmp() to all places: e.g. call to analyticsEventTrackingCode();Google Analytics Code, and New AD re-targeting campaign software
-<?php
+
+    <?php
 Public function isBlueDropEmp($user)
 {
 var $InternalIP = array('192.168.174.1','74.50.230.174');  //192.168.174.1   74.50.230.174
@@ -17,6 +18,6 @@ return False;
 ?>
 <?php
 if (!isBlueDropEmp($this->identity)) {
-echo $this->analyticsEventTrackingCode();
-}
-?>
+    echo $this->analyticsEventTrackingCode();
+    }
+    ?>
