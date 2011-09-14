@@ -16,4 +16,6 @@ This page provides the information about most-use commands approximately (approx
 Git stores a snapshot of what all the files in your project look like in this tree structure each time you commit.
 
 * Git tutorial & command description - http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html
+
+* Doctrine - http://www.doctrine-project.org/docs/orm/2.0/en/index.html
 	
