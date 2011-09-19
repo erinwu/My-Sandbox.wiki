@@ -54,7 +54,7 @@
     :>git ci –m “Addd VERSION file to stable. Closes #x”
     :>git fetch
     :>git rebase origin/master 	  	  	(Oops, wrong branch)
-    :>git rebase – abort  	  		(abort the previous rebase)
+    :>git rebase –- abort  	  		(abort the previous rebase process)
     :>git rebase origin/stable
     :>git push
 
@@ -68,9 +68,9 @@
 ##Branch create branch/merge branch
     :>git branch                        (review all branches)
     :>git checkout -b erin_sandbox	(create branch)
-    :>git erin_sandbox                  (switch branch)
-    :>git merge master		        (in erin_sandbox branch) 
-    :>git branch -D erin_sandbox        (delete branch)
+    :>git erin_sandbox			(switch branch)
+    :>git merge master			(in erin_sandbox branch) 
+    :>git branch -D erin_sandbox	(delete branch)
 
 ##Add/commit the change
     :> git status
