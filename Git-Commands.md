@@ -6,7 +6,7 @@
     :>git checkout –b erin_sandbox			(added -b to create a new branch)
     :>git add .
     :>git status					(check status)
-    :>git ci –m “… Closes #x”			  	(GitHut will close Issue x)
+    :>git ci –m “… Closes #x”			  	(GitHut will close Issue x; to reference, use ref #x)
     :>git status					(check status again)
     :>git log
 
