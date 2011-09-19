@@ -65,12 +65,12 @@
 ##Update master from github
     :>git pull			(in master branch) 
 
-##create branch/merge branch
-    :>git checkout erin_sandbox	
-    :>git merge master		(in erin_sandbox branch) 
-
-##Delete branch
-    :> git branch -D erin_sandbox
+##Branch create branch/merge branch
+    :>git branch                        (review all branches)
+    :>git checkout -b erin_sandbox	(create branch)
+    :>git erin_sandbox                  (switch branch)
+    :>git merge master		        (in erin_sandbox branch) 
+    :>git branch -D erin_sandbox        (delete branch)
 
 ##Add/commit the change
     :> git status
