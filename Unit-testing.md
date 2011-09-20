@@ -1,5 +1,5 @@
-## Add a new column to a table
+## Create a unit testing
 
-    1. db/sql/ (where your sql migrations go for adding the column)
-    2. tests/schema.sql (add the column in here for unit testing)
-    3. update the entity
+    1. 
+    2. 
+    3. 
