@@ -2,6 +2,6 @@
 
 * [[Git Commands]]
 * [[DB]]
-* [[Unit Test]]
+* [[Unit Testing]]
 * [[Other Information]]
 * [[Useful readings]]
