@@ -1,6 +1,6 @@
 ## Add a new column to a table
 
-    0. ** use Notepad to edit all sql files **
+    0. **use Notepad to edit all sql files**
     1. db/sql/ (where your sql migrations go for adding the column)
     2. tests/schema.sql (add the column in here for unit testing)
     3. update the entity
