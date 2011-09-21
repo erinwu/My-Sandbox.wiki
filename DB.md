@@ -5,3 +5,6 @@
     2. tests/schema.sql (add the column in here for unit testing)
     3. update the entity
 
+## Note
+
+    1. Constraint keys should not add as a entity property (i.e. CourseRating does not have course_id or user_id)
