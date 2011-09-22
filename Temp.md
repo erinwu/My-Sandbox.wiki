@@ -1,1 +1,0 @@
-* APP_ENV-local ./MakeModule.php generate {TableName} {entityFileName.php}
