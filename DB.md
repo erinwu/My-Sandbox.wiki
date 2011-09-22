@@ -7,5 +7,6 @@
 
 ## Note
 
+    * to dump an entity; use Doctrine\Common\Util\Debug::dump($courseRating);
     * Constraint keys should not add as a entity property (i.e. CourseRating does not have course_id or user_id)
     * To compare with a boolean type column, we should use string 'true' or 'false'.
