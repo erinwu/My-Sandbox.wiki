@@ -23,7 +23,9 @@
 
 Notes:
     1. git update does fetch and rebase
+
     2. git merge mater (if my own branch is on github, since git update only updates master/qa/stable)
+
 
 ##Update qa branch (Staging server)
     :>git checkout qa
