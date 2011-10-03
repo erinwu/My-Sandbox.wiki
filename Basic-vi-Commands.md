@@ -1,5 +1,3 @@
-**Basic vi Commands**
-
 ## Edit
     c
 
