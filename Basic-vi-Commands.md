@@ -1,17 +1,20 @@
 **Basic vi Commands**
 
-* Edit
+## Edit
     c
 
-* to input commands
+## Command
+    :
+
+## Switch commands line and edit view
     ESC
 
-* Quit without saving
+## Quit without saving
 
-    :q!<Return>  
+    :q! <Return>  
 
-* Save and Quit
+## Save and Quit
 
-    :x<Return>  
+    :x <Return>  
 
 
