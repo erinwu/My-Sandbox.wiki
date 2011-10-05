@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Git Commands]]
-* [[Basic vi Commands]]
+* [[VI Commands & cygwin]]
 * [[DB]]
 * [[Reference Links for some tasks]]
 * [[Access Control]]
