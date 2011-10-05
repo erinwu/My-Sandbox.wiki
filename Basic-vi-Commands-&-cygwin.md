@@ -15,4 +15,7 @@
 
     :x <Return>  
 
+## cope and paste to cygwin
+    copy: highlight the paragraph <return>
+    paste: right-click on the mouse
 
