@@ -5,6 +5,10 @@
     2. tests/schema.sql (add the column in here for unit testing)
     3. update the entity
 
+## DB migration to local
+    1. cd build/
+    2. ruby migrate_sql.rb local
+
 ## Note
 
     * to dump an entity: Doctrine\Common\Util\Debug::dump($courseRating);
