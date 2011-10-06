@@ -7,7 +7,7 @@
 
 ## DB migration to local
     1. cd build/
-    2. ruby migrate_sql.rb local
+    2. ruby migrate_sql.rb virtualmachine_full
 
 ## Note
 
