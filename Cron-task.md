@@ -10,4 +10,4 @@
     mkdir –m 777 emails
 
     3. run script cygwin
-    ./JoshAutoFollow.php autofollow
+    ./LearningNetworkInvite.php invitereminder
