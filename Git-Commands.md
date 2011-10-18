@@ -102,3 +102,7 @@ Notes:
     :>git update
     :>git stash apply
     :>git stash drop
+
+##Hard update after each iteration
+    :>git fetch
+    :>git reset --hard origin/stable
