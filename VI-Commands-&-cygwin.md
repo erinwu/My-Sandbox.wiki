@@ -1,5 +1,5 @@
 ## Edit
-    c (s?)
+    s
 
 ## Command
     :
