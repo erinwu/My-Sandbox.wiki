@@ -9,6 +9,9 @@
     1. cd build/
     2. ruby migrate_sql.rb virtualmachine_full
 
+## To restart postgresql on VM
+    :> sudo service postgresql restart
+
 ## Note
 
     * to dump an entity: Doctrine\Common\Util\Debug::dump($courseRating);
