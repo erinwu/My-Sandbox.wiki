@@ -5,8 +5,9 @@
     2. tests/schema.sql (add the column in here for unit testing)
     3. update the entity
 
-## Create backup tables
+## Create backup tables / restore
     CREATE TABLE cp_user_notification_reference_bak AS SELECT * FROM cp_user_notification_reference;
+    UPDATE cp_notification AS n SET  "desc" = (SELECT "desc" FROM cp_notification_bak b WHERE b.id = n.id)
 
 ## DB migration to local
     1. cd build/
