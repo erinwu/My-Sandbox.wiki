@@ -5,6 +5,9 @@
     2. tests/schema.sql (add the column in here for unit testing)
     3. update the entity
 
+## Create backup tables
+    1. CREATE TABLE cp_user_notification_reference_bak AS SELECT * FROM cp_user_notification_reference;
+
 ## DB migration to local
     1. cd build/
     2. ruby migrate_sql.rb virtualmachine_full
