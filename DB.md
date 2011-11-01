@@ -6,7 +6,7 @@
     3. update the entity
 
 ## Create backup tables
-    1. CREATE TABLE cp_user_notification_reference_bak AS SELECT * FROM cp_user_notification_reference;
+    CREATE TABLE cp_user_notification_reference_bak AS SELECT * FROM cp_user_notification_reference;
 
 ## DB migration to local
     1. cd build/
