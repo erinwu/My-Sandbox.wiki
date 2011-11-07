@@ -4,7 +4,7 @@
 
 ##Feature workflow (always create a new branch to work on)
     :>git checkout –b erin_sandbox			(added -b to create a new branch)
-    :>git add .                                         (-u to add the deleted files)
+    :>git add .                                         (use git add -u to add the deleted files)
     :>git status					(check status)
     :>git ci –m “… Closes #x”			  	(GitHut will close Issue x; to reference, use ref #x)
     :>git status					(check status again)
