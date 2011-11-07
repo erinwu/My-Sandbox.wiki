@@ -12,6 +12,7 @@
 ## DB migration to local
     1. cd build/
     2. ruby migrate_sql.rb virtualmachine_full
+    3. if the version count mess up, run UPDATE migration_version SET sql_version = ??
 
 ## To restart postgresql on VM
     :> sudo service postgresql restart
