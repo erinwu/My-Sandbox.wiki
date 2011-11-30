@@ -105,5 +105,6 @@ Notes:
     :>git stash drop
 
 ##Hard update after each iteration
+    :>git checkout stable
     :>git fetch
     :>git reset --hard origin/stable
