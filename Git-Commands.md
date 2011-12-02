@@ -110,5 +110,8 @@ Notes:
     :>git reset --hard origin/stable
 
 ##Local branch to github
-    :>git push origin erin_473
+    :>git push origin erin_473 (first time to create the branch in repository)
+    :>git add . 
+    :>git ci -m ""
     :>git merge master       (similar to git update)(once push to github, git update won't work)
+    :>git push    
