@@ -108,3 +108,7 @@ Notes:
     :>git checkout stable
     :>git fetch
     :>git reset --hard origin/stable
+
+##Local branch to github
+    :>git push origin erin_473
+    :>git merge master       (similar to git update)(once push to github, git update won't work)
