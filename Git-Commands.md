@@ -114,4 +114,5 @@ Notes:
     :>git add . 
     :>git ci -m ""
     :>git merge master       (similar to git update)(once push to github, git update won't work)
-    :>git push    
+    :>git push   
+    :> (when merging the branch back to master, don't use rebase) 
