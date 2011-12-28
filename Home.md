@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Git Commands]]
-* [[VI Commands & cygwin]]
+* [[Ubuntu & VI Commands & cygwin]]
 * [[DB]]
 * [[Cron Task]]
 * [[Reference Links for some tasks]]
