@@ -18,7 +18,8 @@
     :> sudo service postgresql restart
 
 ## Re-install DB on VM
-    :>
+    1. cd build/
+    2. ruby migrate_sql.rb virtualmachine_full
 
 ## Note
 
