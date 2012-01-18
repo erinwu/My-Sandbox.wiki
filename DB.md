@@ -17,6 +17,9 @@
 ## To restart postgresql on VM
     :> sudo service postgresql restart
 
+## Re-install DB on VM
+    :>
+
 ## Note
 
     * to dump an entity: Doctrine\Common\Util\Debug::dump($courseRating);
