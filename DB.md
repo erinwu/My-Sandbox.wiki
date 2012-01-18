@@ -18,8 +18,11 @@
     :> sudo service postgresql restart
 
 ## Re-install DB on VM
-    1. cd build/
-    2. ruby migrate_sql.rb virtualmachine_full
+    1. pgadmin - drop the whole DB
+    2. pgadmin - create an empty one coursepark_full
+    3. :>fab -c local.cfg replicate_db:source_host=courseparkdev,source_db=coursepark,destination_host=localhost,destination_db=coursepark_full
+    4. :>cd build/
+    5. :>ruby migrate_sql.rb virtualmachine_full
 
 ## Note
 
