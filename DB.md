@@ -21,8 +21,7 @@
     1. pgadmin - drop the whole DB
     2. :>cd ~/sites/coursepark/build
     3. :>fab -c local.cfg replicate_db:source_host=courseparkdev,source_db=coursepark,destination_host=localhost,destination_db=coursepark_full
-    4. :>cd build/
-    5. :>ruby migrate_sql.rb virtualmachine_full
+    4. :>ruby migrate_sql.rb virtualmachine_full
 
 ## Note
 
