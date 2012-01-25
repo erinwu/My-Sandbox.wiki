@@ -116,3 +116,10 @@ Notes:
     :>git merge master       (similar to git update)(once push to github, git update won't work)
     :>git push   
     :> (when merging the branch back to master, don't use rebase) 
+
+##migrate code to staging (code only)
+    make sure the code in my local is up-to-date 
+    :>git checkout master
+    :>git merge-qa 
+    :>git push
+    wait a minute and it should automatically get pushed to staging
