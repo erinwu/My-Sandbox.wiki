@@ -88,7 +88,10 @@ Notes:
 ##Fixing un-committed mistakes
     :> git reset --hard HEAD
 
-##Restore uncommitted file
+##Revert staging file 
+    :>git reset {filename}
+
+##Restore uncommitted file (not yet staging)
     :> git checkout – {filename}    	  	(restores hello.rb to the version in the index)
     :> git checkout  HEAD {filename}           	(restore hello.rb to the version in the HEAD revision)
 
