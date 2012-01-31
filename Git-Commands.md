@@ -12,7 +12,7 @@
 
     :>git fetch 					(on sandbox branch)
     :>git rebase origin/master
-    :>git rebase –i origin/master  			(modify to pick or squash, first to Pick, all rest to Squash)
+    :>git rebase –i origin/master  			(modify to pick or squash, first to Pick, others to Squash)
                                                         (next screen to choose ci message)
 
     :>git checkout master
