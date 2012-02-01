@@ -25,6 +25,7 @@
 
 ## Note
 
+    * el($query->getSql());
     * to dump an entity: Doctrine\Common\Util\Debug::dump($courseRating);
     * Zend_Debug::dump($emails, $label = null, $echo = true); die;
     * Constraint keys should not add as a entity property (i.e. CourseRating does not have course_id or user_id)
