@@ -126,3 +126,7 @@ Notes:
     :>git merge-qa 
     :>git push
     wait a minute and it should automatically get pushed to staging
+
+##submodule##
+    :>git submodule update
+
