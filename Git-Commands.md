@@ -42,8 +42,10 @@ Notes:
     :>git push
 
 ##Hot fixes on Master and Stable:
+    (on master branch)
     :>git co stable
     :>git cherry-pick {hashnum}  e.g. e320fb8aa2e8d1e86f7c479e86dc451e42fa0741
+    :>push
      OR
     (after file modified and committed on master)
     :>git log 	
