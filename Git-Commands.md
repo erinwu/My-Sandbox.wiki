@@ -43,7 +43,7 @@ Notes:
 
 ##Hot fixes on Master and Stable:
     :>git co stable
-    :>git cherry-pick e320fb8aa2e8d1e86f7c479e86dc451e42fa0741
+    :>git cherry-pick {hashnum}  e.g. e320fb8aa2e8d1e86f7c479e86dc451e42fa0741
      OR
     (after file modified and committed on master)
     :>git log 	
