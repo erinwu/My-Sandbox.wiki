@@ -10,6 +10,7 @@
     :>git status					(check status again)
     :>git log
 
+    (if the branch has been pushed to github, ingore rebase on the branch, just make sure all branches are updated before merge)(the next paragraph)
     :>git fetch 					(on sandbox branch)
     :>git rebase origin/master
     :>git rebase –i origin/master  			(modify to pick or squash, first to Pick, others to Squash)
