@@ -1,3 +1,3 @@
-You can change this under your [[[[#accountSetting  %linkText%]]]].
+You can change this under your [[[[#accountSetting \| %linkText%]]]].
 
 %linkText%
