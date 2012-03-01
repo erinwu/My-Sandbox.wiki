@@ -44,7 +44,7 @@ Notes:
 
 ##Hot fixes on Master and Stable:
     (on master branch)
-    :>git co stable
+    :>git co qa (or stable)
     :>git cherry-pick {hashnum}  e.g. e320fb8aa2e8d1e86f7c479e86dc451e42fa0741
     :>push
      OR
