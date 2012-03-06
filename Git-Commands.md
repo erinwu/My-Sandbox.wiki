@@ -42,6 +42,14 @@ Notes:
     :>git rebase –continue  		  	(continue the previous rebase process)
     :>git push
 
+##Conflict on merge:
+    found out which file has conflicts on the merging return messages
+    edit the file
+    :>git add {fielname}
+    :>git status
+    :>git ci -m ""
+    Once commit, the merging transaction will be completed.
+
 ##Hot fixes on Master and Stable:
     (on master branch)
     :>git co qa (or stable)
@@ -135,4 +143,3 @@ Notes:
 
 ##submodule##
     :>git submodule update
-
