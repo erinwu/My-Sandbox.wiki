@@ -11,8 +11,7 @@
     (save and now at command line, and then in the VM)
     nano ~/.ssh/known_hosts (remove all text)    
     
-    ssh staging.coursepark.com
-    (enter key and then password)
+    ssh erin@staging.coursepark.com
 
 
 
