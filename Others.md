@@ -1,7 +1,9 @@
-**SSH**
+**SSH to staging**
 
     ssh erin@staging.coursepark.com
+    cd /var/www/staging-coursepark/
 
+    (might be needed for the first itme connection; not sure)
     nano ~/.ssh/config
     host www.coursepark.com coursepark.com
     ForwardAgent yes
