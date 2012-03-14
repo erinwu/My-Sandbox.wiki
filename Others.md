@@ -4,6 +4,7 @@
     cd /var/www/staging-coursepark/
     tail -f logs/emails.log  (to check email log)
     tail -f -n 100 logs/emails.log (see the last 100 lines)
+    exit (to exit from staging)
 
     (might be needed for the first itme connection; not sure)
     nano ~/.ssh/config
