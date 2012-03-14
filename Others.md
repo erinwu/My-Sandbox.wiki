@@ -1,5 +1,7 @@
 **SSH**
 
+    ssh erin@staging.coursepark.com
+
     nano ~/.ssh/config
     host www.coursepark.com coursepark.com
     ForwardAgent yes
@@ -11,11 +13,6 @@
     (save and now at command line, and then in the VM)
     nano ~/.ssh/known_hosts (remove all text)    
     
-    ssh erin@staging.coursepark.com
-
-
-
-
 **Naming:**
 
     variables with names such as $LNUsers -> would be $lnUsers: variables start with lower case always
