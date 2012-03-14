@@ -8,7 +8,7 @@
     User david
     ForwardAgent yes
 
-    save and now at command line
+    (save and now at command line)
     ssh staging.coursepark.com
 
 
