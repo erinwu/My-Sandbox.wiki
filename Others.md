@@ -11,6 +11,10 @@
     (save and now at command line)
     ssh staging.coursepark.com
 
+    nano /home/ErinW/.ssh/known_hosts
+    nano ~/.ssh/known_hosts
+
+
 
 **Naming:**
 
