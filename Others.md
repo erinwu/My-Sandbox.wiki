@@ -2,7 +2,7 @@
 
     ssh erin@staging.coursepark.com
     cd /var/www/staging-coursepark/
-    tail -f log/emails.log (to check email log)
+    tail -f logs/emails.log  (to check email log)
 
 
     (might be needed for the first itme connection; not sure)
