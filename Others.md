@@ -16,6 +16,12 @@
    
     (save and now at command line, and then in the VM)
     nano ~/.ssh/known_hosts (remove all text)    
+
+    (to kill task)
+    ps -A | grep tail
+    kill −9 995
+
+
     
 **Naming:**
 
