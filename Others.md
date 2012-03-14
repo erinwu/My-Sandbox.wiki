@@ -1,6 +1,6 @@
 **SSH**
-    nano ~/.ssh/config
 
+    nano ~/.ssh/config
     host www.coursepark.com coursepark.com
     ForwardAgent yes
     User david
