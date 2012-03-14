@@ -1,6 +1,6 @@
 **SSH to staging**
 
-    ssh erin@staging.coursepark.com
+     ssh staging.coursepark.com OR ssh erin@staging.coursepark.com
     cd /var/www/staging-coursepark/
     tail -f logs/emails.log  (to check email log)
     tail -f -n 100 logs/emails.log (see the last 100 lines)
