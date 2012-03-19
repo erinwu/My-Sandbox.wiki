@@ -27,6 +27,10 @@
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
  
+**restart VM :**
+
+    sudo shutdown -P now
+
 **Naming:**
 
     variables with names such as $LNUsers -> would be $lnUsers: variables start with lower case always
