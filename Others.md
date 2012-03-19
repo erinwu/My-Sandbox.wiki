@@ -22,8 +22,11 @@
     ps -A | grep tail
     kill −9 995
 
+**restart beanstalk :**
 
-    
+    sudo /etc/init.d/beanstalkd stop
+    sudo /etc/init.d/beanstalkd start
+ 
 **Naming:**
 
     variables with names such as $LNUsers -> would be $lnUsers: variables start with lower case always
