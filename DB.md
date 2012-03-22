@@ -17,7 +17,11 @@
 ## To restart postgresql on VM
     :> sudo service postgresql restart
 
-## Re-install DB on VM
+## Re-install DB on VM **(New)**
+    - https://github.com/CoursePark/coursepark/wiki/Database-replication
+    - if the source is from staging.coursepark.com DB: staging_coursepark, temporary change the username in the fabfile.py  and add a line in ~/.pgpass since Staging is using different authentication.
+
+## Re-install DB on VM (Old)
     1. pgadmin - drop the whole DB
     2. :>cd ~/sites/coursepark/build
     3. :>fab -c local.cfg replicate_db:source_host=courseparkdev,source_db=coursepark,destination_host=localhost,destination_db=coursepark_full
