@@ -19,7 +19,7 @@
 
 ## Re-install DB on VM **(New)**
     - https://github.com/CoursePark/coursepark/wiki/Database-replication
-    - if the source is from staging.coursepark.com DB: staging_coursepark, temporary change the username in the fabfile.py  and add a line in ~/.pgpass since Staging is using different authentication.
+    - if the source is from staging.coursepark.com DB: staging_coursepark, temporary change the pg_dump first username in the fabfile.py  and add a line in ~/.pgpass since Staging is using different authentication.
 
 ## Re-install DB on VM (Old)
     1. pgadmin - drop the whole DB
