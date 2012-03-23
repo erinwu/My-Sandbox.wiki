@@ -145,6 +145,6 @@ Notes:
     :>git submodule update
 
 ##to revert the push (not to use this unless it's necessary)##
-(after done this, send out an email to ask everyone to reset their master branch)
+    (after done this, send out an email to ask everyone to reset their master branch)
     :>git push -f origin HEAD~1:master      (~1 means to revert one push)
-    :>git reset --hard origin/master    
+    :>git reset --hard origin/master
