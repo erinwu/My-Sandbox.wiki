@@ -23,7 +23,7 @@
     :>git update					(any branch) 
     **OR**
     (if my own branch is on github) 
-    :>git update			                (on erin_sandbox branch) 
+    :>git pull origin erin_sandbox	                (on erin_sandbox branch)(to get other's people modification) 
     :>git merge
     
     (Merge back to Master)  
