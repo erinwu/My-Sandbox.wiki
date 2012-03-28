@@ -37,7 +37,7 @@
     :>git merge erin_sandbox    
     :>git log
     :>git push
-    :>git branch -D erin_sandbox	                 (delete branch)
+    :>git branch -d erin_sandbox	                 (delete branch)
 
 Notes:  
     1. git update = git fetch & git rebase origin/master & git rebase origin/qa & git rebase origin/stable
