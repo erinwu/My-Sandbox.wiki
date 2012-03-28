@@ -105,15 +105,13 @@ Notes:
     :> cd ~/updates
     :> ./update.sh
 
-##Fixing un-committed mistakes
-    :> git reset --hard HEAD
-
-##Restore unstaging files (not yet git add .)
+##Restore unstaging filess (not yet git add .)
     :> git checkout – {filename}    	  	(restores hello.rb to the version in the index)
-    :> git checkout  HEAD {filename}           	(restore hello.rb to the version in the HEAD revision)
+    :> git checkout HEAD {filename}           	(restore hello.rb to the version in the HEAD revision)
 
-##Revert staging file (after git add .)
+##Revert staging files (after git add .)
     :>git reset {filename}
+    :> git reset --hard HEAD
 
 ##Undo the last commit
     :> git reset --soft HEAD^   
