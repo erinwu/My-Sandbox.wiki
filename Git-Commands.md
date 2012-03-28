@@ -27,14 +27,14 @@
     
     (Merge back to Master)  
     (if the branch is only local and has NOT been pushed to github)
-    :>git rebase –i origin/master  	                (first to Pick, others to Squash; next screen to choose ci message)
+    :>git rebase –i origin/master  (on erin_sandbox branch, first to Pick, others to Squash; next screen to choose ci message)
     **OR**
     (if my own branch is on github) 
-    (make sure the branch code has the latest master code)
+    (don't rebase; just make sure the branch code has the latest master code)
+
     :>git checkout master
     :>git update
     :>git merge erin_sandbox    
-    
     :>git log
     :>git push
     :>git branch -D erin_sandbox	                 (delete branch)
