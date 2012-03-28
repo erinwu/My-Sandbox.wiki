@@ -18,16 +18,16 @@
     :>git status					(check status again)
     :>git log
 
-    (if the branch has been pushed to github, ingore rebase on the branch, just make sure all branches are updated before merge)(the next paragraph)
-    :>git update					(on erin_sandbox branch)
+    :>git update					(on any branch is okay)
+    (if the branch is only local and has NOT been pushed to github
     :>git rebase –i origin/master  	                (first to Pick, others to Squash; next screen to choose ci message)
-    OR (if my own branch is on github, since git update only updates master/qa/stable) 
-    :>git merge master			(in erin_sandbox branch) 
-        
     :>git checkout master
-    :>git fetch
-    :>git rebase origin/master
-    :>git merge erin_sandbox
+    :>git update
+    :>git merge erin_sandbox    
+    **OR**
+    (if my own branch is on github) 
+    :>git merge master			                (in erin_sandbox branch) 
+    
     :>git log
     :>git push
     :>git branch -D erin_sandbox	                 (delete branch)
