@@ -19,10 +19,12 @@
     copy: highlight the paragraph <return>
     paste: right-click on the mouse
 
+## ubuntu - list file
+    :>ls -la
+
 ## ubuntu - find file
     :>sudo find / -iname 'abc*.*'
 
 ## ubuntu - install package
     :>sudo apt-get install package_abc      (-f)
-
 
