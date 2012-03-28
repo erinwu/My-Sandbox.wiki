@@ -30,8 +30,7 @@
     :>git rebase –i origin/master  (on erin_sandbox branch, first to Pick, others to Squash; next screen to choose ci message)
     **OR**
     (if my own branch is on github) 
-    :>git pull origin erin_sandbox	                (on erin_sandbox branch)(to get other's people modification) 
-    :>git merge
+    :>git pull origin erin_sandbox	                (on erin_sandbox branch)(to make sure haveing other's people modification) 
 
     :>git checkout master
     :>git update
