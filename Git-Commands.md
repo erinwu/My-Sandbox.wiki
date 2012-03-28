@@ -20,10 +20,10 @@
 
     (Merge latest master code to branch)
     (if the branch is only local and has NOT been pushed to github
-    :>git update					(on erin_sandbox branch) 
+    :>git update					(any branch) 
     **OR**
     (if my own branch is on github) 
-    :>git merge master			                (on erin_sandbox branch) 
+    :>git update			                (on erin_sandbox branch) 
     
     (Merge back to Master)  
     (if the branch is only local and has NOT been pushed to github)
