@@ -18,15 +18,22 @@
     :>git status					(check status again)
     :>git log
 
-    :>git update					(on any branch is okay)
+    (Merge latest master code to branch)
     (if the branch is only local and has NOT been pushed to github
+    :>git update					(on erin_sandbox branch) 
+    **OR**
+    (if my own branch is on github) 
+    :>git merge master			                (on erin_sandbox branch) 
+    
+    (Merge back to Master)  
+    (if the branch is only local and has NOT been pushed to github)
     :>git rebase –i origin/master  	                (first to Pick, others to Squash; next screen to choose ci message)
+    **OR**
+    (if my own branch is on github) 
+    (make sure the branch code has the latest master code)
     :>git checkout master
     :>git update
     :>git merge erin_sandbox    
-    **OR**
-    (if my own branch is on github) 
-    :>git merge master			                (in erin_sandbox branch) 
     
     :>git log
     :>git push
@@ -53,11 +60,8 @@ Notes:
 
 ##Push my branch to github
     :>git push origin erin_473 (first time to create the branch in repository)
-    :>git merge master       (similar to git update)(once push to github, git update won't work)
-    :>git push   
-    :> (when merging the branch back to master, don't use rebase) 
 
-##migrate code to staging (code only)
+##migrate all code to staging (code only)
     make sure the code in my local is up-to-date 
     :>git checkout master
     :>git merge-qa 
