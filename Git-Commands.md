@@ -40,7 +40,7 @@
     :>git branch -d erin_sandbox	                 (delete branch)
 
 Notes:  
-    1. git update = git fetch & git rebase origin/master & git rebase origin/qa & git rebase origin/stable
+    1. git update = git pull & git rebase origin/master & git rebase origin/qa & git rebase origin/stable
 
 ##Conflict on branch commit when rebasing:
     :>git status			  	(to know which file has the conflict)
@@ -138,3 +138,6 @@ Notes:
     (after done this, send out an email to ask everyone to reset their master branch)
     :>git push -f origin HEAD~1:master      (~1 means to revert one push)
     :>git reset --hard origin/master
+
+Note:
+
