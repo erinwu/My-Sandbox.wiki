@@ -139,5 +139,10 @@ Notes:
     :>git push -f origin HEAD~1:master      (~1 means to revert one push)
     :>git reset --hard origin/master
 
-Note:
-
+##Pull Request##
+    :)git push origin {branch_name}
+    on Github, switch the branch
+    "Pull Request"
+    Click on Master to switch the Pull-against branch (e.g. from master to translate)
+    "Update Commit Range"
+    Fill out the form and submit
