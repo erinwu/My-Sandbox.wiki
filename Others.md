@@ -27,7 +27,7 @@
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
  
-** Translate - .mo files to be updated with what is in the .po files**
+**Translate - .mo files to be updated with what is in the .po files**
 
     msgfmt languages/en.po -o languages/en.mo
     msgfmt languages/fr.po -o languages/fr.mo
