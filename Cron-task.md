@@ -1,3 +1,13 @@
+## Scheduled 
+
+    --in the code, add error_log('Erin test');
+    return;
+    
+- to run
+        scripts/cron/generic.php Scheduled_NonActivatedUsers
+    - to check for log
+        tail -f sites/coursepark/logs/worker.log
+    
 ## Create a cron task
 
     1. change where emails go in your localconfig 
