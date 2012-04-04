@@ -1,9 +1,9 @@
 ## Scheduled 
 
-    --in the code, add error_log('Erin test');
-    return;
+    - in the code, add error_log('Erin test');
+        return;
     
-- to run
+    - to run
         scripts/cron/generic.php Scheduled_NonActivatedUsers
     - to check for log
         tail -f sites/coursepark/logs/worker.log
