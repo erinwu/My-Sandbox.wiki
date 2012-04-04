@@ -27,6 +27,10 @@
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
  
+** Translate - .mo files to be updated with what is in the .po files
+    msgfmt languages/en.po -o languages/en.mo
+    msgfmt languages/fr.po -o languages/fr.mo
+
 **restart VM :**
 
     sudo shutdown -P now
