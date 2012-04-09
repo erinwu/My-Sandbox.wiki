@@ -146,3 +146,7 @@ Notes:
     Click on Master to switch the Pull-against branch (e.g. from master to translate)
     "Update Commit Range"
     Fill out the form and submit
+
+## Pull a new remote branch to local
+    :) git checkout -b < new_branch > origin/< new_branch > (e.g. git checkout -b newdesign origin/newdesign)
+
