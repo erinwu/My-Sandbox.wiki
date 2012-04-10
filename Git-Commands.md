@@ -148,7 +148,8 @@ Notes:
     Fill out the form and submit
 
 ## Pull a new remote branch to local
+    :) git fetch
+    :) git pull
     :) git co cp-230_remove_subscriptions_from_market_and_search
-    OR
-    :) git checkout -b newdesign origin/newdesign
+
 
