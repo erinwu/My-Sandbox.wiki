@@ -139,7 +139,7 @@ Notes:
     :>git push -f origin HEAD~1:master      (~1 means to revert one push)
     :>git reset --hard origin/master
 
-##Pull Request##
+##Pull Request on GitHub##
     :)git push origin {branch_name}
     on Github, switch the branch
     "Pull Request"
