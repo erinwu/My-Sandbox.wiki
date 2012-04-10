@@ -148,5 +148,7 @@ Notes:
     Fill out the form and submit
 
 ## Pull a new remote branch to local
+    :) git co cp-230_remove_subscriptions_from_market_and_search
+    OR
     :) git checkout -b < new_branch > origin/< new_branch > (e.g. git checkout -b newdesign origin/newdesign)
 
