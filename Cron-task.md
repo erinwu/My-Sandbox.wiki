@@ -15,6 +15,11 @@
         transport: 'file'
         filepath: '<?php echo $__config_basePath; ?>/logs/emails'
 
+##restart beanstalk
+
+    sudo /etc/init.d/beanstalkd stop
+    sudo /etc/init.d/beanstalkd start
+
 
     2. create a writable 'emails' directory in the coursepark/logs folder
     mkdir –m 777 emails
