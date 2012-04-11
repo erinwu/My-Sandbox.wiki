@@ -1,4 +1,4 @@
-##Create a record in DB
+##Create a record in DB for API call security
 
     insert into cp_api_key
     (key,secret,identity_id,type,label)
