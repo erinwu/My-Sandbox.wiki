@@ -15,7 +15,7 @@
         transport: 'file'
         filepath: '<?php echo $__config_basePath; ?>/logs/emails'
 
-##restart beanstalk
+##Restart beanstalk
 
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
