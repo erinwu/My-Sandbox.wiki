@@ -21,11 +21,6 @@
     (to kill task)
     ps -A | grep tail
     kill −9 995
-
-**restart beanstalk :**
-
-    sudo /etc/init.d/beanstalkd stop
-    sudo /etc/init.d/beanstalkd start
  
 **Translate - .mo files to be updated with what is in the .po files**
 
