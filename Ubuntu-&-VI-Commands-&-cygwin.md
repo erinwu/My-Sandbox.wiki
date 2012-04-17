@@ -28,3 +28,10 @@
 ## ubuntu - install package
     :>sudo apt-get install package_abc      (-f)
 
+##stop a task
+
+    :)top
+    :) look for the PID of the task that you want to stop
+    :)CTR-C
+    :)kill -9 {PID number}
+
