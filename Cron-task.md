@@ -28,6 +28,6 @@
 
 ##Clearqueue
 
-    sudo stopcp-worker
+    sudo stop cp-worker
     sudo start cp-worker
 
