@@ -29,5 +29,6 @@
 ##Clearqueue
 
     sudo stop cp-worker
+    worker/clearqueue.php --APP_ENV local
     sudo start cp-worker
 
