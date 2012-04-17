@@ -20,9 +20,14 @@
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
 
-
     2. create a writable 'emails' directory in the coursepark/logs folder
     mkdir –m 777 emails
 
     3. run script cygwin
     ./LearningNetworkInvite.php invitereminder
+
+##Clearqueue
+
+    sudo stopcp-worker
+    sudo start cp-worker
+
