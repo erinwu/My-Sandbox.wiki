@@ -4,7 +4,9 @@
         return;
     
     - to run
-        scripts/cron/generic.php Scheduled_NonActivatedUsers
+        worker/execute.php Scheduled_NonActivatedUsers
+        worker/execute.php Scheduled_NonActivatedUsers --now
+        worker/execute.php Scheduled_NonActivatedUsers --APP_ENV local
     - to check for log
         tail -f sites/coursepark/logs/worker.log
     
@@ -31,4 +33,3 @@
     sudo stop cp-worker
     worker/clearqueue.php --APP_ENV local
     sudo start cp-worker
-
