@@ -4,7 +4,11 @@
     (key,secret,identity_id,type,label)
     values ('2b1248363104f017ae8a540814cbf3f8', 'e9b8feff6cb5b64d455dbe36d6e5acb1',765,'learning_network','CNA Learning Network' )
 
-##Trigger API call
+##Trigger API call (Get)
+
+    curl "http://secure.coursepark.local/api/account?email=erin@coursepark.com&password=xxx"
+
+##Trigger API call (Post)
 
     curl --user 2b1248363104f017ae8a540814cbf3f8:e9b8feff6cb5b64d455dbe36d6e5acb1 -d "email=erin@api1.com&firstname=erinApi1&lastname=WuApi1&password=Chia-Ling&activate=0&publicProfile=0" http://secure.coursepark.local/api/learning-network/765/user
 
