@@ -130,7 +130,8 @@ Notes:
     :>git fetch
     :>git reset --hard origin/stable
 
-##submodule##
+##Update submodule##
+    :>git submodule sync
     :>git submodule update
 
 ##to revert the push##
@@ -151,5 +152,4 @@ Notes:
     :) git fetch
     :) git pull
     :) git co cp-230_remove_subscriptions_from_market_and_search
-
 
