@@ -28,6 +28,10 @@
     3. :>fab -c local.cfg replicate_db:source_host=courseparkdev,source_db=coursepark,destination_host=localhost,destination_db=coursepark_full
     4. :>ruby migrate_sql.rb virtualmachine_full
 
+## some useful script
+
+    * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
+
 ## Note
 
     * el($query->getSql());
