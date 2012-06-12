@@ -1,3 +1,5 @@
+* LN Public or Private
+    https://github.com/CoursePark/coursepark/pull/969
 * Translation Factory
     https://github.com/CoursePark/coursepark/commit/91fb62cb8fb813ad94124fac35b3140bef81f9e6
 * Zend form 1
