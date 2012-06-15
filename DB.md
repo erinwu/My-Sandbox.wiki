@@ -35,7 +35,7 @@
 
 ## Note
 
-    * el($query->getSql());
+    * el($qb->getQuery()->getSql());
     * el($lastViewed->toArray());
     * to avoid gotten lazy loaded, retrieve the entity in the query (e.g. https://github.com/CoursePark/coursepark/commit/1b235963ae6fc20ac71d21c5e0838ef511207012)	
     * to dump an entity: Doctrine\Common\Util\Debug::dump($courseRating);
