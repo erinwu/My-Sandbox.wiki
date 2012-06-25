@@ -4,6 +4,8 @@
     https://github.com/CoursePark/coursepark/pull/991
 * Translation Factory
     https://github.com/CoursePark/coursepark/commit/91fb62cb8fb813ad94124fac35b3140bef81f9e6
+* Tooltip
+    https://github.com/CoursePark/coursepark/commit/1b97cd0b8eb34d29a801c1744ce24fd653391623
 * Zend form 1
     https://github.com/CoursePark/coursepark/commit/773ff0ec5d77bfd1008a5f83400688452c3cfb7d
 * Zend form 2
