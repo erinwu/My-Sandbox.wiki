@@ -1,5 +1,7 @@
 * LN Public or Private
     https://github.com/CoursePark/coursepark/pull/969
+* Disable course launch
+    https://github.com/CoursePark/coursepark/pull/870
 * DB update statement
     https://github.com/CoursePark/coursepark/pull/991
 * Translation Factory
