@@ -18,6 +18,9 @@
     :> sudo service postgresql restart
 
 ## Re-install DB on VM **(New)**
+    - fab localvm clone_live_database (under build)
+
+## Re-install DB on VM **(Old)**
     - https://github.com/CoursePark/coursepark/wiki/Database-replication
     - (fab replicate_db:obfuscate_emails=True)
     - if the source is from staging.coursepark.com DB: staging_coursepark, temporary change the pg_dump first username in the fabfile.py (around line 737)
