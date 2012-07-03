@@ -27,6 +27,10 @@
     msgfmt languages/en.po -o languages/en.mo
     msgfmt languages/fr.po -o languages/fr.mo
 
+**Unit Tests
+
+    rvm use 1.9.3
+
 **restart VM :**
 
     sudo shutdown -P now
