@@ -18,7 +18,8 @@
     :> sudo service postgresql restart
 
 ## Re-install DB on VM **(New)**
-    - fab localvm clone_live_database (under build)
+    - fab localvm2 clone_live_database (under build folder)    
+    - fab localvm clone_live_database (under build folder)
 
 ## Re-install DB on VM **(Old)**
     - https://github.com/CoursePark/coursepark/wiki/Database-replication
