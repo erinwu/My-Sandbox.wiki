@@ -17,3 +17,7 @@
     https://github.com/CoursePark/coursepark/pull/991
 * active users statistics 
     https://serebra.jira.com/browse/CP-383
+
+### Unit Test
+* Watir rspec testing infrastructure
+    https://github.com/CoursePark/coursepark/pull/1022/files
