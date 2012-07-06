@@ -17,6 +17,8 @@
     https://github.com/CoursePark/coursepark/pull/991
 * active users statistics 
     https://serebra.jira.com/browse/CP-383
+* remove duplicate records
+    https://github.com/CoursePark/coursepark/pull/1057
 
 ### Unit Test
 * Watir rspec testing infrastructure
