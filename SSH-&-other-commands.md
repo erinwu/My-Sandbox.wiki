@@ -27,13 +27,17 @@
     msgfmt languages/en.po -o languages/en.mo
     msgfmt languages/fr.po -o languages/fr.mo
 
+**restart VM:**
+
+    sudo shutdown -P now
+
+**restart DB L **
+
+    sudo service postgresql restart
+
 **Unit Tests:**
 
     rvm use 1.9.3
-
-**restart VM :**
-
-    sudo shutdown -P now
 
 **Naming:**
 
