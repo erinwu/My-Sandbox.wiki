@@ -27,11 +27,11 @@
     msgfmt languages/en.po -o languages/en.mo
     msgfmt languages/fr.po -o languages/fr.mo
 
-**restart VM:**
+**Restart VM:**
 
     sudo shutdown -P now
 
-**restart DB:**
+**Restart DB:**
 
     sudo service postgresql restart
 
