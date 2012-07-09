@@ -31,7 +31,7 @@
 
     sudo shutdown -P now
 
-**restart DB L **
+**restart DB:**
 
     sudo service postgresql restart
 
