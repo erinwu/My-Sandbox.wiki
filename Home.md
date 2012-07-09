@@ -6,7 +6,7 @@
 * [[Github]]
 * [[Cron Task]]
 * [[API]]
-* [[Others]]
+* [[SSH & other commands]]
 * [[Reference Links for some tasks]]
 * [[Access Control]]
 * [[Certificate]]
