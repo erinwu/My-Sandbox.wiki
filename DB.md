@@ -20,6 +20,7 @@
 ## Re-install DB on VM **(New)**
     - fab localvm2 clone_live_database (under build folder)    
     - fab localvm clone_live_database (under build folder)
+    - fab development clone_live_database:change_passwords=False
 
 ## Script to import DB from one server to another
     def replicate_db(source_host=None, source_db=None, destination_host=None, destination_db=None):
