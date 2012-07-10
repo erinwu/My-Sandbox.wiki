@@ -19,7 +19,7 @@
     https://serebra.jira.com/browse/CP-383
 * remove duplicate records
     https://github.com/CoursePark/coursepark/pull/1057
-*create a temp table for a later use
+* create a temp table for a later use
     https://github.com/CoursePark/coursepark/pull/1063
 
 ### Unit Test
