@@ -21,6 +21,26 @@
     - fab localvm2 clone_live_database (under build folder)    
     - fab localvm clone_live_database (under build folder)
 
+## Script to import DB from one server to another
+    def replicate_db(source_host=None, source_db=None, destination_host=None, destination_db=None):
+	if source_host is None:
+		source_host = prompt("Source Host: ")
+	if source_db is None:
+		source_db = prompt("Source DB: ")
+	if destination_host is None:
+		destination_host = prompt("Destination Host: ")
+	if destination_db is None:
+		destination_db = prompt("Destination DB: ")
+	if destination_host == 'coursepark.com' or destination_host == '50.57.186.169':
+		print('')
+		print('REFUSING PRODUCTION AS THE DESTINATION')
+		print('  to write to production temporarily comment out this check in fabfile.py')
+	else:
+		local('psql -U postgres -h %s -c "DROP DATABASE IF EXISTS %s"' % (destination_host, destination_db))
+		local('psql -U postgres -h %s -c "CREATE DATABASE %s"' % (destination_host, destination_db))	
+		local('pg_dump -U postgres -h %s %s | psql -U postgres -h %s %s' \
+			% (source_host, source_db, destination_host, destination_db))
+
 ## Re-install DB on VM **(Old)**
     - https://github.com/CoursePark/coursepark/wiki/Database-replication
     - (fab replicate_db:obfuscate_emails=True)
