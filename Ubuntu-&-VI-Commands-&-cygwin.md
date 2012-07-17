@@ -35,3 +35,9 @@
     :)CTR-C
     :)kill -9 {PID number}
 
+## change hosts file
+
+    :) cd /etc
+    :) sudo chmod hosts
+    :) vi hosts
+    (add IP and DNS)
