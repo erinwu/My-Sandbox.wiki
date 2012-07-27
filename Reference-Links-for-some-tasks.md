@@ -25,3 +25,7 @@
 ### Unit Test
 * Watir rspec testing infrastructure
     https://github.com/CoursePark/coursepark/pull/1022/files
+
+### CAPI
+* Create API key
+    https://serebra.jira.com/browse/CP-94
