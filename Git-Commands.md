@@ -116,7 +116,7 @@ Notes:
 ##Undo the last commit
     :> git reset --soft HEAD^   
     :> edit
-    :> git commit -a -c ORIG_HEAD
+    :> git commit -a -c ORIG_HEAD (and then # out the commit message)
 
 ##Update my working directory (update all branches)
     :> cd ~/sites/coursepark/scripts/git
