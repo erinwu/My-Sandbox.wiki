@@ -22,6 +22,11 @@
     ps -A | grep tail
     kill −9 995
  
+**SSH to dev.coursepark.com**
+
+    ssh dev.coursepark.com
+    sudo tail /var/www/dev-coursepark/logs/emails.log 
+
 **Translate - .mo files to be updated with what is in the .po files**
 
     msgfmt languages/en.po -o languages/en.mo
