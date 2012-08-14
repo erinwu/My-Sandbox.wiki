@@ -153,3 +153,6 @@ Notes:
     :) git pull
     :) git co cp-230_remove_subscriptions_from_market_and_search
 
+## Abort a in-progress merge
+    :)git merge --abort
+
