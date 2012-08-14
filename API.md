@@ -15,3 +15,7 @@
 OR
 
     curl --user 2b1248363104f017ae8a540814cbf3f8:e9b8feff6cb5b64d455dbe36d6e5acb1 http://secure.coursepark.local/api/learning-network/1232/course
+
+##create API key
+
+    https://serebra.jira.com/browse/CP-945
