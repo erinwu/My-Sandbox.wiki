@@ -12,6 +12,8 @@
     https://github.com/CoursePark/coursepark/pull/1134
 * Gritter Mesage
     https://github.com/CoursePark/coursepark/pull/1147
+* UI - Add a box
+    https://github.com/CoursePark/coursepark/pull/1195
 
 ### Db script
 * LN Public or Private
