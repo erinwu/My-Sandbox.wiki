@@ -3,7 +3,7 @@
     - in the code, add error_log('Erin test');
         return;
     
-    - to run
+    - to run (under ~/sites/coursepark)
         worker/execute.php Scheduled_NonActivatedUsers
         worker/execute.php Scheduled_NonActivatedUsers --now
         worker/execute.php Scheduled_NonActivatedUsers --APP_ENV local
