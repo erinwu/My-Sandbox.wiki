@@ -156,3 +156,5 @@ Notes:
 ## Abort a in-progress merge
     :)git merge --abort
 
+## Un-do a pull (NOT VERY SURE)
+    :)git reset HEAD@(1)
