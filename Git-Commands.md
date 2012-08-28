@@ -156,5 +156,5 @@ Notes:
 ## Abort a in-progress merge
     :)git merge --abort
 
-## Un-do a pull (NOT VERY SURE)
+## Un-do a pull to local branch temporarily; don't do any commit later on until another pull.
     :)git reset HEAD@(1)
