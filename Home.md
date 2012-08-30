@@ -9,6 +9,7 @@
 * [[SSH & other commands]]
 * [[Reference Links for some tasks]]
 * [[Access Control]]
+* [[Eclipse]]
 * [[Certificate]]
 * [[Other Information]]
 * [[Useful readings]]
