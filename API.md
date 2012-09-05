@@ -21,4 +21,8 @@ OR
     https://serebra.jira.com/browse/CP-945
 
 ## Run API
-    https://chrome.google.com/webstore/detail/fdmmgilgnpjigdojojpjoooidkmcomcm
+    PostMan - https://chrome.google.com/webstore/detail/fdmmgilgnpjigdojojpjoooidkmcomcm
+    - provide the username/password for a superadmin under "Basic Auth" tab
+    - select "POST" option
+    - provide the required params
+    - url http://secure.coursepark.local/api/user-single-sign-on
