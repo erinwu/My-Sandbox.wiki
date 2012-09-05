@@ -31,6 +31,10 @@
 * Watir rspec testing infrastructure
     https://github.com/CoursePark/coursepark/pull/1022/files
 
-### CAPI
+### API
 * Create API key
     https://serebra.jira.com/browse/CP-94
+
+### Performance
+* Profiler
+    https://github.com/CoursePark/coursepark/pull/1226
