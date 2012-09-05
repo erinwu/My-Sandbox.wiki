@@ -19,3 +19,6 @@ OR
 ##Create API key
 
     https://serebra.jira.com/browse/CP-945
+
+## Run API
+    https://chrome.google.com/webstore/detail/fdmmgilgnpjigdojojpjoooidkmcomcm
