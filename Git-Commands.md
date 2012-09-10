@@ -158,7 +158,3 @@ Notes:
 
 ## Un-do a pull to local branch temporarily; don't do any commit later on until another pull.
     :)git reset HEAD@(1)
-
-## Merge a wrong branch to a branch
-    :)git revert -m 1 eae82850fc31dfb6737c66568a06d51ef19d2b8d --eae82850fc31dfb6737c66568a06d51ef19d2b8d is the commit hash(can also get it from github)
-    :)push origin cp-123
