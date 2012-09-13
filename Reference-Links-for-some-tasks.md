@@ -14,6 +14,8 @@
     https://github.com/CoursePark/coursepark/pull/1147
 * UI - Add a box
     https://github.com/CoursePark/coursepark/pull/1195
+* UI - Add loading animation 
+    https://github.com/CoursePark/coursepark/pull/1247
 
 ### Db script
 * LN Public or Private
