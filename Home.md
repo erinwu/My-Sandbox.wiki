@@ -6,7 +6,7 @@
 * [[Github]]
 * [[Cron Task]]
 * [[API]]
-* [[SSH & other commands]]
+* [[SSH & other Sudo commands]]
 * [[Reference Links for some tasks]]
 * [[Access Control]]
 * [[Eclipse]]
