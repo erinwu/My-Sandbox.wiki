@@ -54,6 +54,12 @@
     3. :>fab -c local.cfg replicate_db:source_host=courseparkdev,source_db=coursepark,destination_host=localhost,destination_db=coursepark_full
     4. :>ruby migrate_sql.rb virtualmachine_full
 
+## Import CSV to Production
+    - ssh erin@198.101.158.63
+    - cd /home/erin/csv
+    - https://github.com/CoursePark/coursepark/pull/1264    
+    - http://www.gistutor.com/postgresqlpostgis/10-intermediate-postgresqlpostgis-tutorials/39-how-to-import-or-export-a-csv-file-using-postgresql-copy-to-and-copy-from-queries.html
+
 ## some useful script
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
