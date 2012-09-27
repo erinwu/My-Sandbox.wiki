@@ -29,6 +29,11 @@
 * create a temp table for a later use
     https://github.com/CoursePark/coursepark/pull/1063
 
+###Cron Task
+* schedule one
+    https://github.com/CoursePark/puppet/commit/f9461ae094dc9810d198db351bfea20acc037de2 &
+    https://github.com/CoursePark/puppet/commit/d1fc615b7dc055cff4a34dda9db232a39196beb7
+
 ### Unit Test
 * Watir rspec testing infrastructure
     https://github.com/CoursePark/coursepark/pull/1022/files
