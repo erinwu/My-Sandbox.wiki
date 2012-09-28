@@ -28,15 +28,9 @@
     https://github.com/CoursePark/coursepark/pull/1057
 * create a temp table for a later use
     https://github.com/CoursePark/coursepark/pull/1063
-* get public/private bundles
+* get public/private bundles 
+    https://github.com/CoursePark/coursepark/pull/1297
 
-    select cb.bundle_id, count(distinct ta.id), count(distinct ta2.id)
-    from cp_course_bundles cb
-    join cp_training_area_course tac on tac.course_id = cb.bundle_id
-    join cp_training_area ta on ta.id = tac.training_area_id
-    left join cp_training_area ta2 on ta2.public_visibility = 0 and ta2.id = tac.training_area_id
-    group by cb.bundle_id
-    having count(ta2.id) > 0
 
 ###Cron Task
 * schedule one
