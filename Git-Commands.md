@@ -130,9 +130,10 @@ Notes:
     :>git fetch
     :>git reset --hard origin/stable
 
-##Update submodule##
+##Update submodule##  (git pull on coursepark)
     :>git submodule sync
     :>git submodule update
+
 
 ##to revert the push##
     **(not to use this unless it's very necessary; and only use it when nobody makes any commit in-between)**
