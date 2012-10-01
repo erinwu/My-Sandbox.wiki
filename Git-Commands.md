@@ -130,7 +130,7 @@ Notes:
     :>git fetch
     :>git reset --hard origin/stable
 
-##Update submodule##  (git pull on coursepark)
+##Update submodule##  (submodules don't bring in the latest version when switching branches)
     :>git submodule sync
     :>git submodule update
 
