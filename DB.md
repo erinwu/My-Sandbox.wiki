@@ -58,7 +58,7 @@
     - ssh erin@198.101.158.63
     - cd /home/erin/csv
     - https://github.com/CoursePark/coursepark/pull/1264    
-    - http://www.gistutor.com/postgresqlpostgis/10-intermediate-postgresqlpostgis-tutorials/39-how-to-import-or-export-a-csv-file-using-postgresql-copy-to-and-copy-from-queries.html
+    - (newer one) https://github.com/CoursePark/coursepark/pull/1315
 
 ## some useful script
 
