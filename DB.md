@@ -64,6 +64,13 @@
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
 
+## initiate a querybuilder object
+This is the normal way to create a query builder instance if the queryBuilder class exists in the queryBuilder folder. If none exists, you can still use the Doctrine queryBuilder for an entity by using something like:
+
+    $qb = self::$em
+        ->getRepository('CoursePark\Entity\LearningNetworkDomain')
+        ->createQueryBuilder('learningNetworkDomain');
+
 ## Note
 
     * el($qb->getQuery()->getSql());
