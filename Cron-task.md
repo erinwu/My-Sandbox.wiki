@@ -21,7 +21,7 @@
 
     sudo /etc/init.d/beanstalkd stop
     sudo /etc/init.d/beanstalkd start
-    (if fails, try sudo killall beanstalkd first)
+    (if fails, try 'sudo killall beanstalkd' first)
 
     2. create a writable 'emails' directory in the coursepark/logs folder
     mkdir –m 777 emails
