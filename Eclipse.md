@@ -5,4 +5,6 @@
 
 ## when java.lang.NullPointerException error
 
-    
+    stop ecliapse
+    Contrl-alt-del  End Process on javaw.exe
+    relaunch eclipse
