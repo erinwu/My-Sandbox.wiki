@@ -4,9 +4,9 @@
         return;
     
     - to run (under ~/sites/coursepark)
-        worker/execute.php Scheduled_NonActivatedUsers
-        worker/execute.php Scheduled_NonActivatedUsers --now
-        worker/execute.php Scheduled_NonActivatedUsers --APP_ENV local
+        worker/execute.php Scheduled-NonActivatedUsers
+        worker/execute.php Scheduled-NonActivatedUsers --now
+        worker/execute.php Scheduled-NonActivatedUsers --APP_ENV local
     - to check for log
         tail -f sites/coursepark/logs/worker.log
     
