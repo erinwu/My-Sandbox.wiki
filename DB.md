@@ -18,8 +18,8 @@
     :> sudo service postgresql restart
 
 ## Re-install DB on VM **(New)**
-    - fab localvm2 clone_live_database (under build folder)    
-    - fab localvm clone_live_database (under build folder)
+    - fab localvm clone_live_database
+    - fab localvm reset_database_from_template (restore DB to the last clone status)
     - fab development clone_live_database:change_passwords=False
     - from another source: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
 
