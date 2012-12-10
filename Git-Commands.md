@@ -131,7 +131,8 @@ Notes:
     :>git reset --hard origin/stable
 
 ##Update submodule##  (submodules don't bring in the latest version when switching branches)
-    :>git submodule sync
+    run the following commands under master    
+    :>git submodule sync 
     :>git submodule update
 
 
