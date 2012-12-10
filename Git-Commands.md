@@ -131,7 +131,7 @@ Notes:
     :>git reset --hard origin/stable
 
 ##Update submodule##  (submodules don't bring in the latest version when switching branches)
-    run the following commands under master    
+    run the following commands under ~/sites/coursepark   
     :>git submodule sync 
     :>git submodule update
 
