@@ -27,6 +27,7 @@
 
 ## ubuntu - install package
     :>sudo apt-get install package_abc      (-f)
+    :>sudo apt-get install {function name}
 
 ##stop a task
 
