@@ -42,3 +42,7 @@
     :) sudo chmod hosts
     :) vi hosts
     (add IP and DNS)
+
+## restart php (?)
+
+     :) sudo service php5-fpm restart
