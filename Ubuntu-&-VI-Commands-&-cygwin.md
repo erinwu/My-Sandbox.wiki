@@ -46,3 +46,8 @@
 ## restart php (?)
 
      :) sudo service php5-fpm restart
+
+## change timezone
+
+    :) sudo dpkg-reconfigure tzdata
+    Then selecte "Etc", then "UTC". Had to reboot server to take effect.
