@@ -2,7 +2,8 @@
 
     0. **use Notepad to edit all sql files**
     1. db/sql/ (where your sql migrations go for adding the column)
-    2. tests/schema.sql (add the column in here for unit testing)
+    2. db/schema/join_tables.yml & db/schema/simple_tables.yml
+    2. tests/schemas/pgsql.sql & tests/schemas/sqlite.sql (add the column in here for unit testing)
     3. update the entity
 
 ## Create backup tables / restore
