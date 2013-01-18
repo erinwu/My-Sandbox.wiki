@@ -22,11 +22,8 @@
     - fab localvm clone_live_database
     - fab localvm reset_database_from_template (restore DB to the last clone status)
     - fab development clone_live_database:change_passwords=False
-    - from another source: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
-    - from another source (community DB): fab localvm clone_community_database:source_host=staging.coursepark.com,source_community_db=community
-    - staging postgres password: cpadmin09
-    - local password: bluedrop 
-
+    - from Staging: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
+    - from Staging(community DB): fab localvm clone_community_database:source_host=staging.coursepark.com,source_database=community
 
 ## Script to import DB from one server to another
     def replicate_db(source_host=None, source_db=None, destination_host=None, destination_db=None):
