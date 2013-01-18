@@ -23,6 +23,7 @@
     - fab localvm reset_database_from_template (restore DB to the last clone status)
     - fab development clone_live_database:change_passwords=False
     - from another source: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
+    - from another source (community DB): fab localvm clone_community_database:source_host=staging.coursepark.com,source_community_db=community
 
 
 ## Script to import DB from one server to another
