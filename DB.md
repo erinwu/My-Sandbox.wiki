@@ -24,6 +24,8 @@
     - fab development clone_live_database:change_passwords=False
     - from another source: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
     - from another source (community DB): fab localvm clone_community_database:source_host=staging.coursepark.com,source_community_db=community
+    - staging postgres password: cpadmin09
+    - local password: bluedrop 
 
 
 ## Script to import DB from one server to another
