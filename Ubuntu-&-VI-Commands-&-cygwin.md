@@ -45,7 +45,7 @@
 
 ## restart php
 
-     :) sudo service php-fpm restart
+     :) sudo service php5-fpm restart
 
 ## change timezone
 
