@@ -43,9 +43,9 @@
     :) vi hosts
     (add IP and DNS)
 
-## restart php (?)
+## restart php
 
-     :) sudo service php5-fpm restart
+     :) sudo service php-fpm restart
 
 ## change timezone
 
