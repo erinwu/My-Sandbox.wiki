@@ -16,6 +16,8 @@
     https://github.com/CoursePark/coursepark/pull/1195
 * UI - Add loading animation 
     https://github.com/CoursePark/coursepark/pull/1247
+* Report Record
+    https://github.com/CoursePark/coursepark/pull/1687
 
 ### Db script
 * LN Public or Private
