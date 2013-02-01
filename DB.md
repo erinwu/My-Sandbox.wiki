@@ -64,7 +64,7 @@
     - ssh erin@198.101.158.63
     - cd /home/erin/csv
     - https://github.com/CoursePark/coursepark/pull/1264    
-    - (newer one) https://github.com/CoursePark/coursepark/pull/1315
+    - (newer one) db/sql/00321_import_dreambuilder_questions.sql
 
 ## some useful script
 
