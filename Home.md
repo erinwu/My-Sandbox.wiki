@@ -12,5 +12,5 @@
 * [[Access Control]]
 * [[Eclipse]]
 * [[Certificate]]
-* [[Other Information]]
+* [[System Setting Information]]
 * [[Useful readings]]
