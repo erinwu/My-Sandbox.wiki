@@ -3,7 +3,7 @@
 - http://iso.bluedrop.com/ (bluedrop\erin.wu)
 - VPN: vpn.bluedrop.com (erin.wu)
 - ubuntu on VM: (developer)
-- C:\WINDOWS\system32\drivers\etc\hosts
+- C:\WINDOWS\system32\drivers\etc\hosts (right-click on notepad; open the file)
 - Eclipse PDT: http://wiki.eclipse.org/PDT/Installation#From_Update_Site_2
 - pgadmin - http://www.pgadmin.org/
 - APC - 
