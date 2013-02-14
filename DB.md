@@ -70,6 +70,23 @@
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
 
+## update statement
+
+    UPDATE cp_training_area_course tac
+    SET training_area_id = 1452
+    FROM cp_course c
+    WHERE c.id = tac.course_id
+        AND c.title = 'SMART Training Bundle';
+
+    UPDATE cp_training_area_user_role taur
+    SET training_area_id = 1452
+    FROM cp_user u
+    LEFT JOIN cp_training_area_user_role taur2 ON taur2.training_area_id = 1452 AND taur2.user_id = u.id
+    WHERE taur.training_area_id = 1478
+        AND u.id = taur.user_id
+        AND u.campus_uid IS NOT NULL
+        AND taur2.id IS NULL;
+
 ## initiate a querybuilder object
 This is the normal way to create a query builder instance if the queryBuilder class exists in the queryBuilder folder. If none exists, you can still use the Doctrine queryBuilder for an entity by using something like:
 
