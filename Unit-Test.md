@@ -6,6 +6,12 @@
 
     phpunit --filter testCreate_success_publisherId PromoTest.php
 
+## run converage report
+
+    cd tests/api
+    phpunit --configuration phpunit.coverage.xml.dist
+    fab localvm generate_coverage_report:path=api
+
 ## reinstall PHPUint
 
     - get the latest pear first; make sure use the new one by using the recommended path to call pear
@@ -21,4 +27,3 @@
     :) sudo pear upgrade-all
     :) sudo pear install --alldeps phpunit/PHPUnit
     :) sudo pear install --force --alldeps phpunit/PHPUnit
-
