@@ -1,3 +1,4 @@
+- Git: when seeing permission denied (publickey) - https://help.github.com/articles/generating-ssh-keys
 - https://openair.com/index.pl (Bluedrop Performance Learning)(Erin.Wu)
 - http://iso.bluedrop.com/ (bluedrop\erin.wu)
 - VPN: vpn.bluedrop.com (erin.wu)
