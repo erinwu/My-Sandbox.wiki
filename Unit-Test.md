@@ -7,8 +7,9 @@
     phpunit --filter testCreate_success_publisherId PromoTest.php
 
 ## reinstall PHPUint
-    (get the latest pear first; make sure use the new one using the new path to call pear)
-    Install (run above) on both /usr/share/php/ and /usr/bin/
+
+    - get the latest pear first; make sure use the new one by using the recommended path to call pear
+    - install (run below) on both /usr/share/php/ and /usr/bin/
     :) wget http://pear.php.net/go-pear.phar
     :) php go-pear.phar
     :) pear install phpunit/PHPUnit
