@@ -70,6 +70,15 @@
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
 
+## insert statement
+
+    INSERT INTO cp_training_area_settings(training_area_id, setting_id, value, created_at, updated_at,deleted)
+	SELECT t.id,s.id,1,now(),now(),FALSE
+	FROM cp_training_area t
+	CROSS JOIN cp_settings s
+	LEFT JOIN cp_training_area_settings ts2 ON ts2.training_area_id = t.id AND ts2.setting_id = s.id
+	WHERE ts2.training_area_id IS NULL AND t.name = 'SkillsonlineNS' AND s.name = 'nonfree_warning';
+
 ## update statement
 
     UPDATE cp_training_area_course tac
