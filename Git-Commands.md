@@ -155,6 +155,17 @@ Notes:
     :) git pull
     :) git co cp-230_remove_subscriptions_from_market_and_search
 
+## Submodule code update
+    :) git checkout -b cp-123_update_puppet
+    cd to the submodule directory
+    :)git checkout master
+    :)git pull
+    update the code
+    :)git add .
+    :)git ci -m "new code update"
+    :)git push origin master   (should show at https://github.com/CoursePark/puppet/commits/master)
+    cd back to the sites/coursepark; do a commit, a push, and have a pull request on github
+
 ## Abort a in-progress merge
     :)git merge --abort
 
