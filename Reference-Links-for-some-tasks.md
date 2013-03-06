@@ -12,6 +12,8 @@
     https://github.com/CoursePark/coursepark/commit/908e7d9beed90ac091b0612fbb725ae6fed5f260#diff-3
 * Landing page
     https://github.com/CoursePark/coursepark/pull/1134
+* Landing page link
+    https://www.coursepark.local/landing/index/cme
 * Gritter Mesage
     https://github.com/CoursePark/coursepark/pull/1147
 * UI - Add a box
