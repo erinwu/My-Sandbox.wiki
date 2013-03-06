@@ -23,9 +23,8 @@
 * Report Record
     https://github.com/CoursePark/coursepark/pull/1687
 * Scrubsmag SSO testing
-
-    run update cp_email set email='erinwu2@bluedrop.ca' where email='erinwu@bluedrop.ca'
-    access http://secure.coursepark.local/landing/sso/scrubsmag?uid=19764&ts=1358443040&sig=e62b37c6000736824c1a380e9d5cb077
+    - run update cp_email set email='erinwu2@bluedrop.ca' where email='erinwu@bluedrop.ca'
+    - access http://secure.coursepark.local/landing/sso/scrubsmag?uid=19764&ts=1358443040&sig=e62b37c6000736824c1a380e9d5cb077
 
 ### Db script
 * LN Public or Private
