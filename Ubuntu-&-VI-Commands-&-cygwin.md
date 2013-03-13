@@ -1,3 +1,6 @@
+## change file mode back
+    chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
+
 ## Edit
     s
 
