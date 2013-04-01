@@ -25,8 +25,8 @@
     :> sudo -u postgres pg_dump --schema-only coursepark | sed 's/CREATE TABLE /CREATE UNLOGGED TABLE /' | sed 's/START WITH 1/START WITH 10000/' | perl -i -p -e 's/GRANT SELECT ON TABLE cp_email TO ro;\n//' > tests/schemas/pgsql.sql
 
 ## Re-install DB on VM **(New)**
-    - fab localvm clone_database:source_host=166.78.102.189,source_database=coursepark    
-    - (community DB) fab localvm clone_community_database:source_host=166.78.102.189,source_database=community 
+    - fab localvm clone_database:source_host=166.78.102.189,source_database=coursepark,source_user=postgres   
+    - (community DB) fab localvm clone_community_database:source_host=166.78.102.189,source_database=community,source_user=postgres
     - fab localvm clone_live_database
     - fab localvm reset_database_from_template (restore DB to the last clone status)
     - fab development clone_live_database:change_passwords=False
