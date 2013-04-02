@@ -2,9 +2,9 @@
     chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
 
 ## check exception error log
-    typically we try to capture exceptions and write them to logs/errorlog. however some errors cannot be caught or converted to exceptions and they are written the the web server log
-
-Erin: oh " logs/errorlog", it does not seem to be logged in errorlog file.
+    typically we try to capture exceptions and write them to logs/errorlog
+    depending on the version of php-fpm, that could be 
+    /var/log/php5-fpm.log or /var/log/nginx/coursepark.error.log
 
 ## Edit
     s
