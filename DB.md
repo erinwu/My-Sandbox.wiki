@@ -71,6 +71,12 @@
     - https://github.com/CoursePark/coursepark/pull/1264    
     - (newer one) db/sql/00321_import_dreambuilder_questions.sql
 
+## latest Fab commands
+    - fab clone_latest
+    - fab reset_database
+    - fab migrate
+    - fab build_translations
+
 ## some useful script
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
