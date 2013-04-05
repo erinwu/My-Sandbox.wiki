@@ -119,3 +119,4 @@ This is the normal way to create a query builder instance if the queryBuilder cl
     * Constraint keys should not add as a entity property (i.e. CourseRating does not have course_id or user_id)
     * To compare with a boolean type column, we should use string 'true' or 'false'.
     * set ASCII coding in eclipse
+    * pgpass ~/sites/coursepark/vendor/puppet/files/local/home/pgpass ~/.pgpass
