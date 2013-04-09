@@ -1,6 +1,6 @@
-## Stop unit test when first failure
+## Stop unit test when first failure and exclude some tests
 
-    phpunit --stop-on-failure
+    phpunit --stop-on-failure --exclude-group broken
 
 ## run only one test in a file
 
