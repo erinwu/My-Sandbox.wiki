@@ -53,7 +53,8 @@
 
 ## restart php
 
-     :) sudo service php5-fpm restart
+    rm application/proxies/*
+    :) sudo service php5-fpm restart
 
 ## change timezone
 
