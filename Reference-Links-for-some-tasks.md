@@ -15,7 +15,8 @@
 * Landing page link
     https://www.coursepark.local/landing/index/cme
 * Gritter Mesage
-    https://github.com/CoursePark/coursepark/pull/1147
+    - https://github.com/CoursePark/coursepark/pull/1909/files
+    - https://github.com/CoursePark/coursepark/pull/1147
 * UI - Add a box
     https://github.com/CoursePark/coursepark/pull/1195
 * UI - Add loading animation 
