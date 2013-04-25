@@ -2,6 +2,7 @@
 
     - in the code, add error_log('Erin test');
         return;
+    - can be viewed in tail -f /var/log/nginx/error.log
     
     - to run (under ~/sites/coursepark)
         worker/execute.php Scheduled-NonActivatedUsers
