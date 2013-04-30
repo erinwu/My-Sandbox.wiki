@@ -135,6 +135,13 @@ Notes:
     :>git submodule sync 
     :>git submodule update
 
+##Wrong submodule in the branch## 
+    go into master and see what commit it is currently referencing
+    switch back to your branch
+    cd vendor/puppet and checkout that exact commit
+    cd back to the root coursepark directory
+    add vendor/puppet
+    git commit
 
 ##to revert the push##
     **(not to use this unless it's very necessary; and only use it when nobody makes any commit in-between)**
