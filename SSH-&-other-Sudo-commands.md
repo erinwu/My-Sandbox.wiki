@@ -1,3 +1,7 @@
+** Log **
+
+    tail -f /var/log/nginx/error.log
+
 **SSH to staging**
 
      ssh staging.coursepark.com OR ssh erin@staging.coursepark.com
