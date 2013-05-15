@@ -4,6 +4,8 @@
     https://github.com/CoursePark/coursepark/commit/91fb62cb8fb813ad94124fac35b3140bef81f9e6
 * Gatekeeper Factory
     https://github.com/CoursePark/coursepark/commit/990be22987aa5548a1830597cbbe33d21e947b83
+* Config Factory
+    https://github.com/CoursePark/coursepark/commit/10e9f95a817bcbb778b38f778c773c8abe88aba0
 * Tooltip
     https://github.com/CoursePark/coursepark/commit/1b97cd0b8eb34d29a801c1744ce24fd653391623
 * Zend form 1
