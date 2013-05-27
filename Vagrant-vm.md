@@ -5,3 +5,5 @@
     - vagrant ssh 
     - cd /vagrant
     - php composer.phar update
+
+* run VM box and all applications in Administrator
