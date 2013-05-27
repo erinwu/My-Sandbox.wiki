@@ -1,3 +1,9 @@
+* Edit file
+
+    - Edit in Sublime
+    - git commands in Git Bash; open using Administrator 
+    - cd ~/.ssh/aesforms
+
 * Setup
 
     - Run the vagrant up in Administrator CMD under the users/erin/.ssh/aesforms/
