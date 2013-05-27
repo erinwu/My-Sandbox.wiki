@@ -1,3 +1,7 @@
 * Setup
 
     - Run the vagrant up in Administrator CMD under the users/erin/.ssh/aesforms/
+    - ssh -p 2222 vagrant@127.0.0.1
+    - vagrant ssh 
+    - cd /vagrant
+    - php composer.phar update
