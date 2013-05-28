@@ -11,6 +11,13 @@
     - git commands in Git Bash; open using Administrator 
     - cd ~/.ssh/aesforms
 
+* vagrant commands
+
+    - windows cmd, open using Administrator
+    - cd to c:\Users\Erin\.ssh\aesforms
+    - vagrant up
+    - vagrant provision
+
 * Setup
 
     - Run the vagrant up in Administrator CMD under the users/erin/.ssh/aesforms/
