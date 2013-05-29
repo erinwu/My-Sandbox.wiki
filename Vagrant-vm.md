@@ -22,9 +22,8 @@
 
 * Setup
 
-    - Run the vagrant up in Administrator CMD under the users/erin/.ssh/aesforms/
-    - ssh -p 2222 vagrant@127.0.0.1
-    - vagrant ssh 
-    - cd /vagrant
-    - php composer.phar update
     - [git bash] copy id_rsa to home ssh (cp /c/Users/Erin/.ssh/id_rsa ~/.ssh)
+    - [cmd] vagrant up in Administrator CMD under the users/erin/aesforms/
+    - [cygwin] ssh -p 2222 vagrant@127.0.0.1
+    - [cygwin]cd /vagrant
+    - [cygwin]php composer.phar update
