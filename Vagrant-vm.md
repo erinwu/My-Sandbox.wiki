@@ -13,7 +13,7 @@
     - git commands in Git Bash; open using Administrator 
     - cd ~/.ssh/aesforms
 
-* vagrant commands
+* vagrant commands [cmd: administrator]
 
     - windows cmd, open using Administrator
     - cd to c:\Users\Erin\.ssh\aesforms
@@ -22,8 +22,8 @@
 
 * Setup
 
-    - [git bash] copy id_rsa to home ssh (cp /c/Users/Erin/.ssh/id_rsa ~/.ssh)
-    - [cmd] vagrant up in Administrator CMD under the users/erin/aesforms/
-    - [cygwin] ssh -p 2222 vagrant@127.0.0.1
-    - [cygwin]cd /vagrant
-    - [cygwin]php composer.phar update
+    - [git bash:administrator] copy id_rsa to home ssh (cp /c/Users/Erin/.ssh/id_rsa ~/.ssh)
+    - [cmd:administrator] vagrant up (under the users/erin/aesforms/)
+    - [cygwin:administrator] ssh -p 2222 vagrant@127.0.0.1
+    - [cygwin:administrator]cd /vagrant
+    - [cygwin:administrator]php composer.phar update
