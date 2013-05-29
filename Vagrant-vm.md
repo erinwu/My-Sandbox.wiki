@@ -1,3 +1,5 @@
+* run VM box and all applications in Administrator, include VM
+
 * Edit file
 
     - Edit in Sublime
@@ -26,5 +28,3 @@
     - cd /vagrant
     - php composer.phar update
     - [git bash] copy id_rsa to home ssh (cp /c/Users/Erin/.ssh/id_rsa ~/.ssh)
-
-* run VM box and all applications in Administrator
