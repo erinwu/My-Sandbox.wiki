@@ -13,6 +13,10 @@
     - git commands in Git Bash; open using Administrator 
     - cd ~/.ssh/aesforms
 
+* DB [[cygwin:administrator] ssh -p 2222 vagrant@127.0.0.1]
+
+    - cat db/sql/001-create_sqlite_basic_schema.sql | sqlite3 db/aesforms.db
+
 * vagrant commands [cmd: administrator]
 
     - windows cmd, open using Administrator
