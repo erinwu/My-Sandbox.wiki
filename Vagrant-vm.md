@@ -15,6 +15,7 @@
 
 * DB [[cygwin:administrator] ssh -p 2222 vagrant@127.0.0.1]
 
+    - cd /vagrant
     - cat db/sql/001-create_sqlite_basic_schema.sql | sqlite3 db/aesforms.db
 
 * vagrant commands [cmd: administrator]
