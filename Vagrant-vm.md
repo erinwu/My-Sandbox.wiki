@@ -25,10 +25,12 @@
     - vagrant up
     - vagrant provision
 
-* Setup
+* Install software when provision does not work
 
     - [git bash:administrator] copy id_rsa to home ssh (cp /c/Users/Erin/.ssh/id_rsa ~/.ssh)
     - [cmd:administrator] vagrant up (under the users/erin/aesforms/)
     - [cygwin:administrator] ssh -p 2222 vagrant@127.0.0.1
     - [cygwin:administrator]cd /vagrant
     - [cygwin:administrator]php composer.phar update
+    - [cygwin:administrator]sudo apt-get install php5-mcrypt
+    - [cygwin:administrator]sudo service apache2 restart
