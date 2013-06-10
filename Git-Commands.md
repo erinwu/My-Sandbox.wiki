@@ -146,8 +146,8 @@ Notes:
 ##to revert the push##
     **(not to use this unless it's very necessary; and only use it when nobody makes any commit in-between)**
     (after done this, send out an email to ask everyone to reset their master branch)
-    :>git push -f origin HEAD~1:master      (~1 means to revert one push)
-    :>git reset --hard origin/master
+    :>git push -f origin HEAD~1:cp-2182_paid_course_2_buttons    (~1 means to revert one push)
+    :>git reset --hard origin/cp-2182_paid_course_2_buttons
 
 ##Pull Request on GitHub##
     :)git push origin {branch_name}
