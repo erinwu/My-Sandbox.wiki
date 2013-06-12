@@ -18,7 +18,7 @@
     - cd /vagrant
     - cat db/sql/001-create_sqlite_basic_schema.sql | sqlite3 db/aesforms.db
 
-* vagrant commands [cmd: administrator]
+* Start VM [cmd: administrator]
 
     - windows cmd, open using Administrator
     - cd to c:\Users\Erin\aesforms
