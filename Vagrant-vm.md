@@ -21,7 +21,7 @@
 * vagrant commands [cmd: administrator]
 
     - windows cmd, open using Administrator
-    - cd to c:\Users\Erin\.ssh\aesforms
+    - cd to c:\Users\Erin\aesforms
     - vagrant up
     - vagrant provision
 
