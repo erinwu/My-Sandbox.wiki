@@ -32,7 +32,7 @@
     - https://github.com/CoursePark/coursepark/pull/1826/files
 * Upgrade Doctrine
     - https://github.com/CoursePark/coursepark/pull/1902
-* Add a submodule
+* Add an outside resource as a submodule
     - https://github.com/CoursePark/coursepark/pull/2071
 
 
