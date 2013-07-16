@@ -90,6 +90,12 @@
 
 ## update statement
 
+    UPDATE cp_course c
+    SET publisher_id = (select id from cp_publisher where publisher='Smart')
+    FROM cp_course c2
+    JOIN cp_training_area_training_area tata ON tata.primary_training_area_id=c2.source_training_area_id AND secondary_training_area_id=2195
+    WHERE c2.id = c.id and c2.publisher_id is null;
+
     UPDATE cp_training_area_course tac
     SET training_area_id = 1452
     FROM cp_course c
