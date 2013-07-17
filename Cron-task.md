@@ -8,6 +8,7 @@
         worker/execute.php Scheduled-NonActivatedUsers
         worker/execute.php Scheduled-NonActivatedUsers --now
         worker/execute.php Scheduled-NonActivatedUsers --APP_ENV local
+        /var/www/coursepark/worker/execute.php Corrector-MissedCompletedCertificationStatuses
     - to check for log
         tail -f sites/coursepark/logs/worker.log
     
