@@ -34,6 +34,8 @@
     - https://github.com/CoursePark/coursepark/pull/1902
 * Add an outside resource as a submodule
     - https://github.com/CoursePark/coursepark/pull/2071
+* To test wizard
+    - https://github.com/CoursePark/coursepark/pull/2120
 
 
 ### Db script
