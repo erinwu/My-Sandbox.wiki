@@ -9,6 +9,7 @@
         worker/execute.php Scheduled-NonActivatedUsers --now
         worker/execute.php Scheduled-NonActivatedUsers --APP_ENV local
         /var/www/coursepark/worker/execute.php Corrector-MissedCompletedCertificationStatuses
+        worker/execute.php Scheduled-ArchiveSignals --data "{\"offsetId\": 1000}"
     - to check for log
         tail -f sites/coursepark/logs/worker.log
     
