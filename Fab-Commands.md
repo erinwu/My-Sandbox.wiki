@@ -1,6 +1,10 @@
 * translations
     - fab localvm build_translations
 
+* sphinx
+    - sudo searchd -c /etc/sphinxsearch/sphinx.conf
+    - sudo /usr/bin/indexer --all --rotate --config /etc/sphinxsearch/sphinx.conf
+
 * To deploy the application to staging 
 
     - get appropriate dome9 leases
