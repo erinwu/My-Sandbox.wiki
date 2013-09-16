@@ -1,5 +1,8 @@
-* translations
-    - fab localvm build_translations
+* latest Fab commands
+    - fab lovalvm clone_latest
+    - fab lovalvm reset_database
+    - fab lovalvm migrate
+    - fab lovalvm build_translations
 
 * sphinx
     - sudo searchd -c /etc/sphinxsearch/sphinx.conf
