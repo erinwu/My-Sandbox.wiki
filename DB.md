@@ -70,10 +70,10 @@
     - (newer one) db/sql/00321_import_dreambuilder_questions.sql
 
 ## latest Fab commands
-    - fab clone_latest
-    - fab reset_database
-    - fab migrate
-    - fab build_translations
+    - fab lovalvm clone_latest
+    - fab lovalvm reset_database
+    - fab lovalvm migrate
+    - fab lovalvm build_translations
 
 ## some useful script
 
