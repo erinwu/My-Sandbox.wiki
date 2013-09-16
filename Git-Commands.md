@@ -1,6 +1,7 @@
     $ ssh developer@coursepark.local    (bluedrop)
-    $ git config --global user.name "Your Name Comes Here"
-    $ git config --global user.email you@yourdomain.example.com
+    $ git config --global user.name "Erin Wu"
+    $ git config --global user.email "erin@coursepark.com"
+    $ git config --global color.ui true
 
 ##Add/commit the change
     :> git status
