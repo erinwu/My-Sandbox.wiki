@@ -1,3 +1,6 @@
+* translations
+    - fab localvm build_translations
+
 * To deploy the application to staging 
 
     - get appropriate dome9 leases
