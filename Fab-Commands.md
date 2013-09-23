@@ -1,8 +1,8 @@
 * latest Fab commands
-    - fab lovalvm clone_latest
-    - fab lovalvm reset_database
-    - fab lovalvm migrate
-    - fab lovalvm build_translations
+    - fab localvm clone_latest
+    - fab localvm reset_database
+    - fab localvm migrate
+    - fab localvm build_translations
 
 * sphinx
     - sudo searchd -c /etc/sphinxsearch/sphinx.conf
