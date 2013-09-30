@@ -11,3 +11,6 @@
     - sudo chgrp -R www-data /vagrant
     - chown www-data logs*
     - sudo chmod -R 777 /vagrant/logs
+
+## create a Network; map to A
+    - login as another account. use the same word as login and password. Login is not vagrant@IP. Just vagrant.
