@@ -1,3 +1,13 @@
+## Commands
+    - tail -f logs/errorlog
+    - sudo /etc/init.d/beanstalkd stop
+    - sudo /etc/init.d/beanstalkd start
+    - sudo service postgresql restart
+    - fab localvm clone:source_host=xxx.xx.xxx.xxx,source_database=coursepark,source_user=postgres
+    - msgfmt languages/en.po -o languages/en.mo
+    - sudo service postgresql restart
+    - sudo shutdown -P now
+
 ## update VM
     - update_vm
 
