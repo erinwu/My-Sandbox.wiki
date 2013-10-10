@@ -6,6 +6,7 @@
     - sudo service postgresql restart
     - fab localvm clone:source_host=xxx.xx.xxx.xxx,source_database=coursepark,source_user=postgres
     - msgfmt languages/en.po -o languages/en.mo
+    - ruby migrate_sql.rb virtualmachine
     - sudo service postgresql restart
     - sudo shutdown -P now
 
