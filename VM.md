@@ -26,3 +26,12 @@
 
 ## create a Network; map to A
     - login as another account. use the same word as login and password. Login is not vagrant@IP. Just vagrant.
+
+## switched to a wrong branch and can't switch back to master
+    (error: unable to unlink old '.gitignore' (Permission denied)
+    (error: unable to unlink old '.gitmodules' (Permission denied))
+    - sudo chown -R vagrant:www-data .
+    - git stash
+    - try git checkout master
+    - remove un-existing files if needed
+    - git checkout master
