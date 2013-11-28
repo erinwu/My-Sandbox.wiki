@@ -5,4 +5,4 @@
     - node_modules/.bin/grunt test:auto
 
 ## run a single test
-    - change `it('should be logged in', function() {` to `iit`
+    - change `it('should be logged in', function() {` to `iit...`
