@@ -8,7 +8,9 @@
     - msgfmt languages/en.po -o languages/en.mo
     - ruby migrate_sql.rb virtualmachine
     - sudo service postgresql restart
+    - sudo service php5-fpm restart
     - sudo shutdown -P now
+    - chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
 
 ## update VM
     - update_vm
