@@ -4,5 +4,8 @@
     - node_modules/.bin/grunt develop
     - node_modules/.bin/grunt test:auto
 
+## Bower
+    - node_modules/.bin/bower install
+
 ## run a single test
     - change `it('should be logged in', function() {` to `iit...`
