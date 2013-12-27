@@ -11,7 +11,7 @@
         /var/www/coursepark/worker/execute.php Corrector-MissedCompletedCertificationStatuses
         worker/execute.php Scheduled-ArchiveSignals --data "{\"offsetId\": 1000}"
     - to check for log
-        tail -f sites/coursepark/logs/worker.log
+        tail -f logs/worker.log
     
 ## Create a cron task
 
