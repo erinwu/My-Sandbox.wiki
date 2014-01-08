@@ -11,6 +11,7 @@
     - sudo service php5-fpm restart
     - sudo shutdown -P now
     - chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
+    - fab localvm setup_sphinx
 
 ## update VM
     - update_vm
