@@ -37,3 +37,7 @@
     sudo stop cp-worker
     worker/clearqueue.php --APP_ENV local
     sudo start cp-worker
+
+##Set up a cron task on Production
+
+    https://bitbucket.org/coursepark/puppet/commits/e071632d3c7da0d90d2f835fd3c970c5aa3c414c
