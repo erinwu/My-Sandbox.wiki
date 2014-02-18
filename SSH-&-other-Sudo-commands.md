@@ -1,6 +1,6 @@
 ** Log **
 
-    http://166.78.237.44/  //check for which server
+    http://198.61.251.81/  //check for which server
     dome 9; grant prod.www.php{:serverNum}
     ssh erin@166.78.237.44
     
