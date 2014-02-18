@@ -2,6 +2,7 @@
 
     http://166.78.237.44/  //check for which server
     dome 9; grant prod.www.php{:serverNum}
+    ssh erin@166.78.237.44
     
     tail -f /var/log/nginx/error.log
 
