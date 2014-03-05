@@ -5,6 +5,8 @@
     ssh erin@166.78.237.44
     
     tail -f /var/log/nginx/error.log
+    sudo tail -f /var/log/nginx/coursepark.error.log
+    sudo tail -f /var/log/nginx/coursepark-api.error.log
 
 **SSH to staging**
 
