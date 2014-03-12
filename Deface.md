@@ -5,7 +5,7 @@
     - node_modules/.bin/grunt test:auto
 
 ## Install
-    - node_modules/.bin/bower install
+    - node_modules/.bin/bower install (if not working, delete 'component' folder first)
     - npm install
 
 ## run a single test
