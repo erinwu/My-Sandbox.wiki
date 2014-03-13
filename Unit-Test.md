@@ -2,6 +2,7 @@
 
     ./unittests.sh --exclude-group external,broken
     phpunit --stop-on-failure --exclude-group broken
+    phpunit -c phpunit.all.xml.dist
 
 ## run only one test in a file
 
