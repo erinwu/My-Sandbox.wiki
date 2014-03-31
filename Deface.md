@@ -1,4 +1,5 @@
 ## Commands
+    - node_modules/.bin/grunt
     - node_modules/.bin/grunt develop --browsers PhantomJS
     - node_modules/.bin/grunt server
     - node_modules/.bin/grunt develop
@@ -6,7 +7,7 @@
 
 ## Install
     - node_modules/.bin/bower install (if not working, delete 'component' folder first)
-    - npm install
+    - npm install (if not working, delete 'node_modules' folder first)
     - npm outdated
 
 ## run a single test
