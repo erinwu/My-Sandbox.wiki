@@ -53,4 +53,6 @@
     - sudo service php5-fpm restart
     - ls -la config/site
     - chmod a-x config/site/.gitignore
-
+    - vi /etc/php5/cli/conf.d/sqlite3.ini (comment out extension=sqlite3.so)
+    - vi /etc/php5/cli/conf.d/pdo_pgsql.ini (comment out extension=pdo_pgsql.so)
+    - vi /etc/php5/cli/conf.d/pdo_sqlite.in (comment out extension=pdo_sqlite.so)
