@@ -42,9 +42,7 @@
 ## update_vm
     - update_vm
     - sudo chmod -R 777 /vagrant/application/config/site/
-    - sudo service php5-fpm restart
-    - ls -la config/site
-    - chmod a-x config/site/.gitignore
+    - (change the env.php)
 
 ## first time to update_vm
     - mkdir -p /vagrant/vendor/puppet/files/dev/home/.ssh
