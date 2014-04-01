@@ -38,3 +38,21 @@
     - try git checkout master
     - remove un-existing files if needed
     - git checkout master
+
+## update_vm
+    - update_vm
+    - sudo chmod -R 777 /vagrant/application/config/site/
+    - sudo service php5-fpm restart
+    - ls -la config/site
+    - chmod a-x config/site/.gitignore
+
+## first time to update_vm
+    - mkdir -p /vagrant/vendor/puppet/files/dev/home/.ssh
+    - cp ~/.ssh/id_rsa /vagrant/vendor/puppet/files/dev/home/.ssh/id_rsa
+    - cp ~/.ssh/config /vagrant/vendor/puppet/files/dev/home/.ssh/config
+    - update_vm
+    - sudo chmod -R 777 /vagrant/application/config/site/
+    - sudo service php5-fpm restart
+    - ls -la config/site
+    - chmod a-x config/site/.gitignore
+
