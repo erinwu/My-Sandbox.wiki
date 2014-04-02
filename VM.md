@@ -41,7 +41,7 @@
 
 ## update_vm
     - update_vm
-    - sudo chmod -R 777 /vagrant/application/config/site/
+    - sudo service php5-fpm restart
     - (change the env.php)
     - 'superusers' => array(
 		30700,
