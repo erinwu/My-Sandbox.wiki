@@ -52,6 +52,6 @@
     - sudo chmod -R 777 /vagrant/application/config/site/
     - sudo service php5-fpm restart
     - ls -la config/site
-    - chmod a-x config/site/.gitignore
+    - chmod a-x application/config/site/.gitignore
     - sudo vi /etc/php5/cli/conf.d/pgsql.ini (comment out extension=pdo.so by adding a ; at the beginning of the line)
     - sudo chmod 600 /home/vagrant/.ssh/config
