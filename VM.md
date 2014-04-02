@@ -13,9 +13,6 @@
     - chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
     - fab localvm setup_sphinx
 
-## update VM
-    - update_vm
-
 ## copy key
 
     - vi ~/.ssh/id_rsa
