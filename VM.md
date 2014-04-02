@@ -43,6 +43,9 @@
     - update_vm
     - sudo chmod -R 777 /vagrant/application/config/site/
     - (change the env.php)
+    - 'superusers' => array(
+		30700,
+	),
 
 ## first time to update_vm
     - mkdir -p /vagrant/vendor/puppet/files/dev/home/.ssh
