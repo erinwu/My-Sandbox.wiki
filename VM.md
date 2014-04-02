@@ -52,7 +52,7 @@
     - cp ~/.ssh/id_rsa /vagrant/vendor/puppet/files/dev/home/.ssh/id_rsa
     - cp ~/.ssh/config /vagrant/vendor/puppet/files/dev/home/.ssh/config
     - update_vm
-    - sudo chmod -R 777 /vagrant/application/config/site/
+    - sudo chown vagrant:vagrant /vagrant/application/config/site/env.php
     - sudo service php5-fpm restart
     - ls -la config/site
     - chmod a-x application/config/site/.gitignore
