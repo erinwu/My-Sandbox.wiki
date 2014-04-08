@@ -1,6 +1,6 @@
 ## Commands
     - node_modules/.bin/grunt
-    - node_modules/.bin/grunt jshint
+    - node_modules/.bin/grunt jshint  -- check for JS errors
     - node_modules/.bin/grunt develop --browsers PhantomJS
     - node_modules/.bin/grunt server
     - node_modules/.bin/grunt develop
