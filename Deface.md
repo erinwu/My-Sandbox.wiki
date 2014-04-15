@@ -8,6 +8,7 @@
 
 ## Install
     - node_modules/.bin/bower install (if not working, delete 'component' folder first)
+        ( sometimes you need to enter the phrase)
     - npm install (if not working, delete 'node_modules' folder first)
     - npm outdated
 
