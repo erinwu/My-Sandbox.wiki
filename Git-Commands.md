@@ -190,10 +190,9 @@ Notes:
     (if something wrong: git reset --hard origin/master, but then need to make sure all branches that were pushed to staging but not on Master should be merge again)
     :) git merge YOUR-BRANCH-NAME
     :) git push --force origin staging
-    (build staging)
-    :) ssh-agent && ssh-add
-    :) cd build
-    :) fab staging deploy
-    (run DB scripts)
-    :) cd scripts
-    :) ./migrate_sql.rb staging 
+    https://bitbucket.org/coursepark/coursepark/wiki/Release_Process
+    :) eval `ssh-agent`
+    :) ssh-add
+    (to open all ports on Dome9)
+    :) fab migrate:dbenv=staging
+    :) fab build publish:label=unstable sethosts:staging/app deploy
