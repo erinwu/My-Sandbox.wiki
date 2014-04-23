@@ -183,3 +183,9 @@ Notes:
 ## Git Hook: To force a commit when the pre-commit hook returns false
     :) git commit --no-verify   
     https://github.com/CoursePark/coursepark/pull/1911#issuecomment-16870851
+
+## release to Staging
+    :) git checkout staging
+    :) git pull origin staging
+    :) git merge YOUR-BRANCH-NAME
+    :) git push origin staging
