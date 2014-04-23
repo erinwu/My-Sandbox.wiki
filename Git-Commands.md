@@ -187,5 +187,13 @@ Notes:
 ## release to Staging
     :) git checkout staging
     :) git pull origin staging
+    (if something wrong: git reset --hard origin/master, but then need to make sure all branches that were pushed to staging but not on Master should be merge again)
     :) git merge YOUR-BRANCH-NAME
     :) git push origin staging
+    (build staging)
+    :) ssh-agent && ssh-add
+    :) cd build
+    :) fab staging deploy
+    (run DB scripts)
+    :) cd scripts
+    :) ./migrate_sql.rb staging 
