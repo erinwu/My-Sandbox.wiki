@@ -185,6 +185,7 @@ Notes:
     https://github.com/CoursePark/coursepark/pull/1911#issuecomment-16870851
 
 ## release to Staging
+    :) make sure YOUR-BRANCH-NAME has the latest code with latest master merged in
     :) git checkout staging
     :) git pull origin staging
     (if something wrong: git reset --hard origin/master, but then need to make sure all branches that were pushed to staging but not on Master should be merge again)
