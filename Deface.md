@@ -11,6 +11,7 @@
         ( sometimes you need to enter the phrase)
     - npm install (if not working, delete 'node_modules' folder first)
     - npm outdated
+    - if something strange during the build, stop grunt, Ctrl+Alt+Del and delete Node process
 
 ## run a single test
     - change `it('should be logged in', function() {` to `iit...`
