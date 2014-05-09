@@ -12,6 +12,7 @@
     - sudo shutdown -P now
     - chmod 644 application/modules/mycoursepark/views/scripts/mylearningprofileajax/location-edit.phtml
     - fab localvm setup_sphinx
+    - fab localvm reindex_sphinx
 
 ## copy key
 
