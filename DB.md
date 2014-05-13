@@ -74,6 +74,7 @@
     - fab localvm reset_database
     - fab localvm migrate
     - fab localvm build_translations
+    - fab localvm migrate:migration_number=478
 
 ## some useful script
 
