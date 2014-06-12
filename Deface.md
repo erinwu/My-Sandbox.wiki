@@ -13,5 +13,10 @@
     - npm outdated
     - if something strange during the build, stop grunt, Ctrl+Alt+Del and delete Node process
 
-## run a single test
+## Run a single test
     - change `it('should be logged in', function() {` to `iit...`
+
+## Add a library
+    - bower.json: add the new library into
+    - on Gruntfile.js, add the library into around line 66 (CSS if needed)
+    - on ctrl, under .module(), add the library
