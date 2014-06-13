@@ -24,7 +24,7 @@
 ## Customize a third-party library
     - git clone https://github.com/isteven/angular-multi-select.git
     - cd angular-multi-select (switch to the library folder on local)
-    - git checkout -n allow-default-title (create a new branch)
+    - git checkout -b allow-default-title (create a new branch)
     - cp angular-multi-select.js /c/Users/Erin/deface.coursepark.local/app/components/isteven-angular-multiselect/s (get the latest code)
     - make changes the file in deface component folder on another Git Bash window
     - cp /c/Users/Erin/deface.coursepark.local/app/components/isteven-angular-multiselect/angular-multi-select.js angular-multi-select . (copy back to library folder)
