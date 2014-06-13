@@ -21,7 +21,7 @@
     - on Gruntfile.js, add the library into around line 66 (CSS if needed)
     - on ctrl, under .module(), add the library
 
-## Customize a 2-party library
+## Customize a third-party library
     - git clone https://github.com/isteven/angular-multi-select.git
     - cd angular-multi-select (switch to the library folder on local)
     - git checkout -n allow-default-title (create a new branch)
