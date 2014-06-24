@@ -119,6 +119,9 @@ Notes:
     :> edit
     :> git commit -a -c ORIG_HEAD (and then # out the commit message)
 
+##pull wrong branch to master  ( on master, I did git pull origin CP-111)
+    :> git reset --hard origin/master
+
 ##Update my working directory (update all branches)
     :> cd ~/sites/coursepark/scripts/git
     :>git stash
