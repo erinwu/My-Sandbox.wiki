@@ -132,3 +132,6 @@ This is the normal way to create a query builder instance if the queryBuilder cl
     * set ASCII coding in eclipse
     * pgpass ~/sites/coursepark/vendor/puppet/files/local/home/pgpass ~/.pgpass
     * SELECT merge_accounts('primaryemail@domain.com', 'duplicateaccount@domain.com');
+
+## Disable trigger
+    * ALTER TABLE cp_user DISABLE TRIGGER ALL
