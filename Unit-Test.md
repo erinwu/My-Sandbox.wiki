@@ -30,3 +30,6 @@
     :) sudo pear upgrade-all
     :) sudo pear install --alldeps phpunit/PHPUnit
     :) sudo pear install --force --alldeps phpunit/PHPUnit
+
+## new phpunit version
+    :) ./unittests.sh --stderr
