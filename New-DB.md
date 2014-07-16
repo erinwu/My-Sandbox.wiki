@@ -1,5 +1,8 @@
 ## New DB
 
+### restart server
+- docker run -d -p 5432:5432 bln-api-db
+
 ### setup server
 - get id_rsa from coursepark (vi ~/.ssh/id_rsa, copy the content to sublime first)
 - run docker
