@@ -1,6 +1,7 @@
 ## New DB
 
 ### setup server
+- get id_rsa from coursepark (vi ~/.ssh/id_rsa, copy the content to sublime first)
 - mkdir -p ~/.ssh
 - vi ~/.ssh/id_rsa
 - chmod 600 ~/.ssh/id_rsa
