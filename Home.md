@@ -1,5 +1,8 @@
 # Table of Contents
 
+* [[VM]]
+* [[Deface]]
+* [[New DB]]
 * [[Git Commands]]
 * [[Ubuntu & VI Commands & cygwin]]
 * [[DB]]
@@ -18,6 +21,4 @@
 * [[System Setting Information]]
 * [[Useful readings]]
 * [[Campus Links]]
-* [[VM]]
-* [[Deface]]
 * [[Vagrant VM]]
