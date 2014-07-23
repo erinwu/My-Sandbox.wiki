@@ -1,6 +1,6 @@
 ## Commands
     - tail -f logs/errorlog
-    - ./unittests.sh --exclude-group broken,campus,strikeiron --all
+    - ./unittests.sh --stderr --exclude-group broken,campus,strikeiron --all
     - sudo /etc/init.d/beanstalkd stop
     - sudo /etc/init.d/beanstalkd start
     - sudo service postgresql restart
