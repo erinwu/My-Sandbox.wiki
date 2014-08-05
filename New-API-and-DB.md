@@ -1,3 +1,11 @@
+## New API
+- 
+
+### error on npm install (304 error)
+- npm cache clean
+- {delete node_modules}
+- npm install
+
 ## New DB
 
 ### restart server
