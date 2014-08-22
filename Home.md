@@ -2,7 +2,6 @@
 
 * [[VM]]
 * [[Deface]]
-* [[New DB]]
 * [[Git Commands]]
 * [[Ubuntu & VI Commands & cygwin]]
 * [[DB]]
