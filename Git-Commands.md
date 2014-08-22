@@ -1,4 +1,6 @@
     $ ssh developer@coursepark.local    (bluedrop)
+    $ git clone git@bitbucket.org:coursepark/bln-web.git
+    $ cd to the directory
     $ git config --global user.name "Erin Wu"
     $ git config --global user.email "erin@coursepark.com"
     $ git config --global color.ui true
