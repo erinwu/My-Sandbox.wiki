@@ -15,6 +15,11 @@
     - fab localvm reindex_sphinx
     - fab localvm reset_database
 
+## Restart windows
+    - Run Boot2Docker Start from window menu
+    - Login to docker using docker login (erinwu/name+3+2)
+    - Run docker run -d -p 5432:5432 coursepark/bln-api-db
+
 ## copy key
 
     - vi ~/.ssh/id_rsa
