@@ -62,3 +62,7 @@
     - chmod a-x application/config/site/.gitignore
     - sudo vi /etc/php5/cli/conf.d/pgsql.ini (comment out extension=pdo.so by adding a ; at the beginning of the line)
     - sudo chmod 600 /home/vagrant/.ssh/config
+
+## Send out email (.env)
+    - APP_EMAIL_TRANSPORT=PICKUP
+    - APP_EMAIL_TRANSPORT=SMTP
