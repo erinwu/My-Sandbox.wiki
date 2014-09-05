@@ -1,2 +1,0 @@
-## Commands
-    - npm cache clean
