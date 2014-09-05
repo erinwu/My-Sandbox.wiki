@@ -1,6 +1,9 @@
 # Table of Contents
 
 * [[VM]]
+* [[Git Commands]]
+* [[DB]]
+* [[NPM]]
 * [[Deface]]
 * [[Git Commands]]
 * [[Ubuntu & VI Commands & cygwin]]
