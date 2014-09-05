@@ -1,7 +1,6 @@
 # Table of Contents
 
 * [[BLN-API]]
-* [[VM]]
 * [[Git Commands]]
 * [[DB]]
 * [[Deface]]
