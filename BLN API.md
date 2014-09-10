@@ -11,6 +11,7 @@
     - docker login
     - erinwu/+266/erin@coursepark.com
     - docker run -d -p 5432:5432 coursepark/bln-api-db
+    - pgadmin blnapi
 
 ## NPM Commands
     - npm install
