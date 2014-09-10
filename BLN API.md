@@ -6,6 +6,11 @@
     - node_modules/.bin/grunt env knexmigrate:latest
     - node_modules/.bin/grunt env knexmigrate:rollback
 
+## Restart DB (computer restart)
+    - start docker from window menu
+    - docker login
+    - erinwu/+266/erin@coursepark.com
+
 ## NPM Commands
     - npm install
     - npm update
