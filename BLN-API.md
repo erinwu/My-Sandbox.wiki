@@ -10,6 +10,7 @@
     - start docker from window menu
     - docker login
     - erinwu/+266/erin@coursepark.com
+    - docker run -d -p 5432:5432 coursepark/bln-api-db
 
 ## NPM Commands
     - npm install
