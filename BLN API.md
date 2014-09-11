@@ -1,5 +1,7 @@
-## API Docs
+## Commands
+    -  node_modules/.bin/grunt server
     -  node_modules/.bin/grunt docs
+    -  node_modules/.bin/grunt test
 
 ## DB Commands
     - node_modules/.bin/grunt env knexmigrate:make:{nursing_add_events}
