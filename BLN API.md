@@ -14,6 +14,7 @@
     - erinwu/+266/erin@coursepark.com
     - docker run -d -p 5432:5432 coursepark/bln-api-db
     - pgadmin blnapi
+    - run `boot2docker ip` on BAPI window to get DB host ip
 
 ## NPM & Bower Commands 
     - npm install
