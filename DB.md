@@ -1,6 +1,7 @@
 ## New DB Repository
 
     - https://bitbucket.org/coursepark/bln-api-db/overview
+    - run `boot2docker ip` on BAPI window to get the pgadmin host ip
 
 ## Add a new column to a table
 
