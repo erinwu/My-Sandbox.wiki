@@ -1,3 +1,9 @@
+**SSH to local**
+
+    ssh vagrant@192.168.72.129
+    vagrant
+    cd /vagrant
+
 ** Log **
 
     http://198.61.251.81/  //check for which server
