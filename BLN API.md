@@ -10,10 +10,10 @@
 
 ## Restart DB (computer restart)
     - start docker from window menu
-    - docker login
-    - erinwu/+266/erin@coursepark.com
+    - docker login (ignore?)
+    - erinwu/+266/erin@coursepark.com (ignore?)
     - docker run -d -p 5432:5432 coursepark/bln-api-db
-    - pgadmin blnapi
+    - pgadmin blnapi/blnapi
     - run `boot2docker ip` on BAPI window to get DB host ip
 
 ## NPM & Bower Commands 
