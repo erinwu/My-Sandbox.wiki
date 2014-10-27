@@ -19,6 +19,7 @@
 
 ## NPM & Bower Commands 
     - npm install
+    - npm install --msvs-version=2012
     - npm update
     - npm cache clean
     - node_modules/.bin/bower install
