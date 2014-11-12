@@ -16,7 +16,7 @@
     - run `node_modules/.bin/grunt env knexmigrate:latest`
     - removed 5 acl tables
     - cmd using administrator
-    - `login heruko`  (https://toolbelt.heroku.com/)
+    - `heroku login` (https://toolbelt.heroku.com/)
     - password: {API key} from https://dashboard-next.heroku.com/account
     - run `node_modules/.bin/grunt e buildAcl`
 
