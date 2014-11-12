@@ -22,11 +22,12 @@
 
 ## Restart DB (computer restart)
     - start docker from window menu
-    - docker login (ignore?)
-    - erinwu/+266/erin@coursepark.com (ignore?)
+    - docker login (ignore)
+    - erinwu/+266/erin@coursepark.com (ignore)
     - docker run -d -p 5432:5432 coursepark/bln-api-db
     - pgadmin blnapi/blnapi
-    - run `boot2docker ip` on BAPI window to get DB host ip
+    - docker run --name bln-api-redis -p 6379:6379 redis
+    - run `boot2docker ip` on BAPI window to get DB host ip (ignore)
 
 ## NPM & Bower Commands 
     - npm install
