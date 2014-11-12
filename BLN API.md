@@ -14,11 +14,12 @@
     - run `grunt server`
     - got a latest DB from staging to my local
     - run `node_modules/.bin/grunt env knexmigrate:latest`
-    - removed 5 acl tables
+    - run `node_modules/.bin/grunt e buildAcl`
+    - [rebuild acl tables on staging)
     - cmd using administrator
     - `heroku login` (https://toolbelt.heroku.com/)
     - password: {API key} from https://dashboard-next.heroku.com/account
-    - run `node_modules/.bin/grunt e buildAcl`
+   
 
 ## Restart DB (computer restart)
     - start docker from window menu
