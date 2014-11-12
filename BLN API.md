@@ -10,6 +10,16 @@
     - node_modules/.bin/grunt env knexmigrate:latest
     - node_modules/.bin/grunt env knexmigrate:rollback
 
+## Rebuild ACL tables Commands
+    - run `grunt server`
+    - got a latest DB from staging to my local
+    - run `node_modules/.bin/grunt env knexmigrate:latest`
+    - removed 5 acl tables
+    - cmd using administrator
+    - `login heruko`
+    - password: {API key} from https://dashboard-next.heroku.com/account
+    - run `node_modules/.bin/grunt e buildAcl`
+
 ## Restart DB (computer restart)
     - start docker from window menu
     - docker login (ignore?)
