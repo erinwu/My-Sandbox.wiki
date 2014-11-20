@@ -27,6 +27,8 @@
     - erinwu/+266/erin@coursepark.com (ignore)
     - docker run -d -p 5432:5432 coursepark/bln-api-db
     - pgadmin blnapi/blnapi
+    - docker ps (to see which dockers are running)
+    - docker rm bln-api-redis
     - docker run --name bln-api-redis -p 6379:6379 -d redis
    
 
