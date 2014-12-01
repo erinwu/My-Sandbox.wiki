@@ -3,6 +3,7 @@
     -  node_modules/.bin/grunt docs
     -  node_modules/.bin/grunt test
     -  node_modules/.bin/grunt test:windows
+    -  node_modules/.bin/grunt hint
     -  node_modules/.bin/grunt env coverage
 
 ## DB Commands
