@@ -38,6 +38,9 @@
     - docker run --name bln-api-redis -p 6379:6379 redis
     - docker rm bln-api-redis
 
+## Remove/delete docker container
+    - docker rm -f {container name}  (get it from docker ps)
+
 ## NPM & Bower Commands 
     - npm install
     - npm install --msvs-version=2010
