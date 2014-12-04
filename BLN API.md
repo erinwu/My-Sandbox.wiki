@@ -47,3 +47,12 @@
     - npm update
     - npm cache clean
     - node_modules/.bin/bower install
+
+## Testing using Production data
+    - grunt server
+    - run down.sql
+    - clone DB to local
+    - update all password to password
+    - remove down.sql, remove db.raw(up) & self.populate(seed) then(s) from helpers/fixture.helper.js
+    - run grunt server
+    - https://bln-web.coursepark.local:8000/mckinsey/login
