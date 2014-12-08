@@ -16,6 +16,7 @@
     UPDATE cp_notification AS n SET  "desc" = (SELECT "desc" FROM cp_notification_bak b WHERE b.id = n.id)
 
 ## DB migration to local
+    (new) fab localvm migrate
     1. cd build/
     2. ruby migrate_sql.rb virtualmachine_full
     3. if the version count mess up, run UPDATE migration_version SET sql_version = ??
