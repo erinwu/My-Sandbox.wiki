@@ -50,11 +50,10 @@
     - node_modules/.bin/bower install
 
 ## Testing using Production data
-    - grunt server
-    - run down.sql
+    - run down.sql (to clear up everything if any)
     - clone DB to local
-    - update all password to password
+    - update all passwords to password
     - remove down.sql, remove db.raw(up) & self.populate(seed) then(s) from helpers/fixture.helper.js
-    - run grunt server
-    - run grunt server web
-    - https://bln-web.coursepark.local:8000/mckinsey/login
+    - run grunt server (bln-api for acl population)
+    - grunt server (bln-web)    
+    - https://bln-web.coursepark.local:8000/app/mckinsey/login
