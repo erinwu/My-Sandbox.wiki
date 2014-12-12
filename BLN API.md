@@ -56,4 +56,5 @@
     - update all password to password
     - remove down.sql, remove db.raw(up) & self.populate(seed) then(s) from helpers/fixture.helper.js
     - run grunt server
+    - run grunt server web
     - https://bln-web.coursepark.local:8000/mckinsey/login
