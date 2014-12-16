@@ -1,3 +1,13 @@
+**Comment commands**
+
+    - tail -f logs/errorlog
+    - sudo service postgresql restart
+    - fab localvm clone_latest
+    - fab localvm reset_database
+    - fab localvm migrate
+    - fab localvm migrate:migration_number=478
+    - fab localvm build_translations
+
 **SSH to local**
 
     ssh vagrant@192.168.72.129
@@ -52,10 +62,6 @@
 **Restart VM:**
 
     sudo shutdown -P now
-
-**Restart DB:**
-
-    sudo service postgresql restart
 
 **Unit Tests:**
 
