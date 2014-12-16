@@ -2,6 +2,7 @@
 
 * [[BLN-API]]
 * [[Git Commands]]
+* [[CP]]
 * [[BLN-WEB]]
 * [[DB]]
 * [[Deface]]
@@ -12,7 +13,6 @@
 * [[Cron Task]]
 * [[API]]
 * [[Unit Test]]
-* [[SSH & other Sudo commands]]
 * [[Fab Commands]]
 * [[Reference Links for some tasks]]
 * [[Quiz Report Record]]
