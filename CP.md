@@ -7,6 +7,12 @@
     - fab localvm migrate
     - fab localvm migrate:migration_number=478
     - fab localvm build_translations
+    - sudo /etc/init.d/beanstalkd stop
+    - sudo /etc/init.d/beanstalkd start
+    - sudo stop cp-worker
+    - worker/clearqueue.php --APP_ENV local
+    - sudo start cp-worker
+    - sudo service php5-fpm restart
 
 **SSH to local**
 
