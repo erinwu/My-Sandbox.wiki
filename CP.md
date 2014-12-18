@@ -16,6 +16,7 @@
 
 **SSH to local**
 
+    vagrant ssh
     ssh vagrant@192.168.72.129
     vagrant
     cd /vagrant
