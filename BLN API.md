@@ -53,6 +53,7 @@
     - run down.sql (to clear up everything if any)
     - clone DB to local
     - update all passwords to password
+    - update organization set key='blue-yonder-inc'
     - remove down.sql, remove db.raw(up) & self.populate(seed) then(s) from helpers/fixture.helper.js
     - run grunt server (bln-api for acl population)
     - grunt server (bln-web)    
