@@ -1,5 +1,6 @@
 **Comment commands**
 
+    - vagrant up (enter laptop password)
     - tail -f logs/errorlog
     - sudo service postgresql restart
     - fab localvm clone_latest
