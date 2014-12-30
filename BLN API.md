@@ -1,22 +1,21 @@
 ## Commands
-    -  node_modules/.bin/grunt server
-    -  node_modules/.bin/grunt docs
-    -  node_modules/.bin/grunt test
+    -  grunt server
+    -  grunt docs
+    -  grunt test
     -  node_modules/.bin/grunt test:windows
-    -  node_modules/.bin/grunt hint
-    -  node_modules/.bin/grunt env coverage
+    -  grunt hint
     -  grunt exec:version
 
 ## DB Commands
-    - node_modules/.bin/grunt env knexmigrate:make:{nursing_add_events}
-    - node_modules/.bin/grunt env knexmigrate:latest
-    - node_modules/.bin/grunt env knexmigrate:rollback
+    - grunt env knexmigrate:make:{nursing_add_events}
+    - grunt env knexmigrate:latest
+    - grunt env knexmigrate:rollback
 
 ## Rebuild ACL tables Commands
     - run `grunt server`
     - got a latest DB from staging to my local
-    - run `node_modules/.bin/grunt env knexmigrate:latest`
-    - run `node_modules/.bin/grunt e buildAcl`
+    - run `grunt env knexmigrate:latest`
+    - run `grunt e build-acl`
     - [rebuild acl tables on staging)
     - cmd using administrator
     - `heroku login` (https://toolbelt.heroku.com/)
@@ -54,7 +53,7 @@
     - run down.sql (to clear up everything if any)
     - clone DB to local
     - update organization set key='blue-yonder-inc'
-    - grunt e build-acl to rebuild ACL
+    - grunt e build-acl ; to rebuild ACL
     - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
 
 ## Testing using Demo data
