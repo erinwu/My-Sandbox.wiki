@@ -50,10 +50,9 @@
     - node_modules/.bin/bower install
 
 ## Testing using Production data
+    - grunt server on bln-api and bln-web
     - run down.sql (to clear up everything if any)
     - clone DB to local
-    - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
     - update organization set key='blue-yonder-inc'
-    - remove down.sql, remove db.raw(up) & self.populate(seed) then(s) from helpers/fixture.helper.js
-    - run grunt server (bln-api for acl population)
-    - grunt server (bln-web)
+    - grunt e build-acl to rebuild ACL
+    - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
