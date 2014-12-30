@@ -56,3 +56,6 @@
     - update organization set key='blue-yonder-inc'
     - grunt e build-acl to rebuild ACL
     - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
+
+## Testing using Demo data
+    - grunt e load-fixture ; will load fixture and inserting acl
