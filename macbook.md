@@ -6,3 +6,7 @@
 
     cd ~/.dotfiles
     vi zsh/config.zsh
+
+**upgrade Node**
+
+    brew upgrade node
