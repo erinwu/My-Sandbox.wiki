@@ -33,6 +33,11 @@
     sudo tail -f /var/log/nginx/coursepark-api.error.log
     tail -f logs/doctrine.log
 
+**Release to staging**
+
+    - no need to switch to staging branch
+    - https://bitbucket.org/coursepark/coursepark/wiki/Release_Process
+
 **SSH to staging**
 
      ssh staging.coursepark.com OR ssh erin@staging.coursepark.com
