@@ -15,7 +15,7 @@
     - sudo start cp-worker
     - sudo service php5-fpm restart
 
-**Run Fab commands**
+**Run Fab/sudo commands**
 
     cd coursepark
     vagrant ssh
