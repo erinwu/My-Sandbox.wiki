@@ -15,11 +15,11 @@
     - sudo start cp-worker
     - sudo service php5-fpm restart
 
-**SSH to local**
+**Run Fab commands**
 
+    cd coursepark
     vagrant ssh
-    ssh vagrant@192.168.72.129
-    vagrant
+    (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
 
 ** Log **
