@@ -26,7 +26,8 @@
     - start docker from window menu
     - docker login (ignore)
     - erinwu/+2digit+266/erin@coursepark.com (ignore)
-    - docker run -d -p 5432:5432 coursepark/bln-api-db (docker run --name bln-api-db -d -p 5432:5432 coursepark/bln-api-db)
+    - docker run --name bln-api-db -d -p 5432:5432 coursepark/bln-api-db:9.4
+    - (old) docker run -d -p 5432:5432 coursepark/bln-api-db (docker run --name bln-api-db -d -p 5432:5432 coursepark/bln-api-db)
     - pgadmin blnapi/blnapi
     - docker ps (to see which dockers are running)
     - docker rm bln-api-redis
