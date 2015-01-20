@@ -14,6 +14,7 @@
     - worker/clearqueue.php --APP_ENV local
     - sudo start cp-worker
     - sudo service php5-fpm restart
+    - fab localvm setup_sphinx
 
 **Run Fab/sudo commands**
 
