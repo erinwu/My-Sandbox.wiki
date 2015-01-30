@@ -53,10 +53,10 @@
     - grunt server on bln-api and bln-web
     - run down.sql (to clear up everything if any)
     - clone DB to local
-    - update organization set key='blue-yonder-inc'
+    - update organization set key='blue-yonder-inc';
+    - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
     - grunt e build-acl ; to rebuild ACL
     - grunt env knexmigrate:latest
-    - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
 
 ## Testing using Demo data
     - grunt e load-fixture ; will load fixture and inserting acl
