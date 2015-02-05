@@ -60,3 +60,7 @@
 
 ## Testing using Demo data
     - grunt e load-fixture ; will load fixture and inserting acl
+
+## env setting rule
+    - If it's a route test that needs AWS_SECRET_ACCESS_KEY, then it needs to be set in test/routes/env.js
+    - If it's NOT a route test, then that test needs to set AWS_SECRET_ACCESS_KEY itself and unset it after the test
