@@ -5,4 +5,6 @@ Commands
 
 Function toggle
 
-    -  ?ftEnable=followers
+    - ?ft=followers
+    - ?ft=learnspace
+    - https://blue-yonder-inc.bluedrop.local:8000/app/courses?ft=learnspace
