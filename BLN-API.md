@@ -5,6 +5,7 @@
     -  node_modules/.bin/grunt test:windows
     -  grunt hint
     -  grunt exec:version
+    - grunt e exec:test:0.50:0.51
 
 ## DB Commands
     - grunt env knexmigrate:make:{nursing_add_events}
