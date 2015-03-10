@@ -111,6 +111,7 @@ Notes:
 ##Restore unstaging filess (not yet git add .)
     :> git checkout – {filename}    	  	(restores hello.rb to the version in the index)
     :> git checkout HEAD {filename}           	(restore hello.rb to the version in the HEAD revision)
+    :> git checkout master app/mockups/course_uploader.html
 
 ##Revert staging files (after git add .)
     :>git reset {filename}
