@@ -9,6 +9,10 @@ Function toggle
     - ?ft=learnspace
     - https://blue-yonder-inc.bluedrop.local:8000/app/courses?ft=learnspace
 
+Translation
+
+    - https://bitbucket.org/coursepark/bln-web/commits/2d35ddc7bb35e13494e566082e855c0ab15e8be0
+
 Note:
 
     - missing ENV for sass, you would need to run grunt config:sass.
