@@ -18,7 +18,7 @@
 
 **Run Fab/sudo commands**
 
-    cd coursepark
+    vagrant up (if not yet up)
     vagrant ssh
     (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
