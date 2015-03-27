@@ -8,6 +8,7 @@ Function toggle
     - ?ft=followers
     - ?ft=learnspace
     - ?ft=i18n
+    - ?ft=multilingual
     - https://blue-yonder-inc.bluedrop.local:8000/app/courses?ft=learnspace
 
 Translation
