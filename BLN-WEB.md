@@ -9,6 +9,7 @@ Function toggle
     - ?ft=learnspace
     - ?ft=i18n
     - ?ft=multilingual
+    - scormengine
     - https://blue-yonder-inc.bluedrop.local:8000/app/courses?ft=learnspace
 
 Translation
