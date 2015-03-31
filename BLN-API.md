@@ -35,9 +35,8 @@
     - docker run --name bln-api-redis -p 6379:6379 -d redis
     - docker rm $(docker ps -a -q) (delete all containers)
     - docker rmi coursepark/bln-api-db (delete all images)
-    - docker rmi `docker images -aq` (get rid of everything; postgres logs)
+    - in virtualBox, right-click on the VM, Stop it and remove it (get rid of everything; postgres logs)
     - docker logs 8ebd1b0d1749 (check logs)
-   
 
 ## Redis DB (run first time)
     - run `boot2docker ip` on BAPI window to get DB host ip
