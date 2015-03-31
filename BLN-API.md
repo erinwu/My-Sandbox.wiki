@@ -35,7 +35,7 @@
     - docker run --name bln-api-redis -p 6379:6379 -d redis
     - docker rm $(docker ps -a -q) (delete all containers)
     - docker rmi coursepark/bln-api-db (delete all images)
-    - docker rmi `docker images -aq` (get rid of everything)
+    - docker rmi `docker images -aq` (get rid of everything; postgres logs)
    
 
 ## Redis DB (run first time)
