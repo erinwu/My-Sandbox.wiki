@@ -7,6 +7,7 @@
     -  grunt exec:version
     -  grunt e exec:test:0.50:0.51
     -  console.log(new Error('').stack);
+    -  grunt clock
 
 ## DB Commands
     - grunt env knexmigrate:make:{nursing_add_events}
