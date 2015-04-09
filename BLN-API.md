@@ -69,3 +69,6 @@
 ## env setting rule
     - If it's a route test that needs AWS_SECRET_ACCESS_KEY, then it needs to be set in test/routes/env.js
     - If it's NOT a route test, then that test needs to set AWS_SECRET_ACCESS_KEY itself and unset it after the test
+
+## useful links:
+    - add a mock service in spec https://bitbucket.org/coursepark/bln-api/commits/50fa17a710be2103c3bc7f42c6bb456811999b78
