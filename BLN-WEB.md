@@ -5,6 +5,7 @@ Commands
 
 Function toggle
 
+    - ?ft=assignment-submission
     - ?ft=followers
     - ?ft=learnspace
     - ?ft=i18n
