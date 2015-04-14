@@ -58,14 +58,15 @@
     - grunt server on bln-api and bln-web
     - run down.sql (to clear up everything if any)
     - clone DB to local
-    - update organization set key='blue-yonder-inc';
-    - update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
     - 
-{code}select workspace.id, product.id, product.name, class.id, class.name, * 
-from "workspace"
-join product on product.id=workspace."productId"
-join class on class.id=workspace."classId"
-order by workspace.id desc{code}
+        update organization set key='blue-yonder-inc';
+        update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
+    - 
+        select workspace.id, product.id, product.name, class.id, class.name, * 
+        from "workspace"
+        join product on product.id=workspace."productId"
+        join class on class.id=workspace."classId"
+        order by workspace.id desc{code}
     - grunt e build-acl ; to rebuild ACL
     - grunt env knexmigrate:latest
 
