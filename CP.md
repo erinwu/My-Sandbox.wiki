@@ -23,6 +23,7 @@
     (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
     Local DB password: bluedrop
+    update cp_email set confirmed=1 where email='erin@1.com'
 
 ** Log **
 
