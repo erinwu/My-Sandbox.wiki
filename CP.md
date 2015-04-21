@@ -23,7 +23,17 @@
     (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
     Local DB password: bluedrop
+    
+** DB Scripts **
+
     update cp_email set confirmed=1 where email='erin@1.com'
+    select u.language_id,* 
+    from cp_user u
+    join cp_email e on e.id=u.primary_email_id
+    where email in (
+        ''
+    )
+    select * from cp_training_area_training_area where primary_training_area_id=5080
 
 ** Log **
 
