@@ -22,6 +22,7 @@
     vagrant ssh
     (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
+    Local DB password: bluedrop
 
 ** Log **
 
