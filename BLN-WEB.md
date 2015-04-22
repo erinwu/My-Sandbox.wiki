@@ -10,6 +10,7 @@ Function toggle
     - ?ft=learnspace
     - ?ft=i18n
     - ?ft=multilingual
+    - ?ft=new-resource-upload
     - ServiceFeatureToggle.isEnabled('resource-attachment-type');
     - scormengine
     - https://blue-yonder-inc.bluedrop.local:8000/app/courses?ft=learnspace
