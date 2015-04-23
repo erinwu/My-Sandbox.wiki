@@ -13,7 +13,8 @@
     -  grunt e load-fixture:teardown will completely clear your database of both data and schema
 
 ## DB Commands
-    - grunt env knexmigrate:make:{nursing_add_events}
+    - grunt e migrate:make:YOUR_NEW_MIGRATION_NAME_HERE`
+    - grunt e import:make:YOUR_NEW_MIGRATION_NAME_HERE`
     - grunt env knexmigrate:latest
     - grunt env knexmigrate:rollback
     - grunt e migrate:latest
