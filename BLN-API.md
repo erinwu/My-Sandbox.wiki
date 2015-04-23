@@ -16,6 +16,8 @@
     - grunt env knexmigrate:make:{nursing_add_events}
     - grunt env knexmigrate:latest
     - grunt env knexmigrate:rollback
+    - grunt e migrate:latest
+    - grunt e import:latest
     To test schema migrations:
     -  grunt e load-fixture:teardown and make sure your database is empty
     -  grunt e migrate:latest should bring your database to the correct schema (no data)
