@@ -8,11 +8,18 @@
     -  grunt e exec:test:0.50:0.51
     -  console.log(new Error('').stack);
     -  grunt clock
+    -  grunt e load-fixture:server will clear and setup your database with the demo server fixture data
+    -  grunt e load-fixture:schema will clear and setup your database with only the app schema (no data)
+    -  grunt e load-fixture:teardown will completely clear your database of both data and schema
 
 ## DB Commands
     - grunt env knexmigrate:make:{nursing_add_events}
     - grunt env knexmigrate:latest
     - grunt env knexmigrate:rollback
+    To test schema migrations:
+    -  grunt e load-fixture:teardown and make sure your database is empty
+    -  grunt e migrate:latest should bring your database to the correct schema (no data)
+    -  grunt e migrate:rollback should clear your database again (except for the migrations table, which is expected)
 
 ## Rebuild ACL tables Commands
     - run `grunt server`
