@@ -13,12 +13,12 @@
     -  grunt e load-fixture:teardown will completely clear your database of both data and schema
 
 ## DB Commands
-    - grunt e migrate:make:YOUR_NEW_MIGRATION_NAME_HERE`
-    - grunt e import:make:YOUR_NEW_MIGRATION_NAME_HERE`
+    - grunt e migrate:schema:make:YOUR_NEW_MIGRATION_NAME_HERE
+    - grunt e migrate:data:make:YOUR_NEW_MIGRATION_NAME_HERE
     - grunt env knexmigrate:latest
     - grunt env knexmigrate:rollback
-    - grunt e migrate:latest
-    - grunt e import:latest
+    - grunt e migrate:schema:latest
+    - grunt e migrate:data:latest
     To test schema migrations:
     -  grunt e load-fixture:teardown and make sure your database is empty
     -  grunt e migrate:latest should bring your database to the correct schema (no data)
