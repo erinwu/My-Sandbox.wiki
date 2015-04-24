@@ -15,14 +15,12 @@
 ## DB Commands
     - grunt e migrate:schema:make:YOUR_NEW_MIGRATION_NAME_HERE
     - grunt e migrate:data:make:YOUR_NEW_MIGRATION_NAME_HERE
-    - grunt env knexmigrate:latest
-    - grunt env knexmigrate:rollback
     - grunt e migrate:schema:latest
     - grunt e migrate:data:latest
-    To test schema migrations:
-    -  grunt e load-fixture:teardown and make sure your database is empty
-    -  grunt e migrate:latest should bring your database to the correct schema (no data)
-    -  grunt e migrate:rollback should clear your database again (except for the migrations table, which is expected)
+    - grunt e migrate:schema:rollback
+    - grunt e load-fixture:teardown (make sure database empty)
+    - grunt env knexmigrate:latest (old)
+    - grunt env knexmigrate:rollback (old)
 
 ## Rebuild ACL tables Commands
     - run `grunt server`
