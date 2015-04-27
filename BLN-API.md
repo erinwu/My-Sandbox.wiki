@@ -89,6 +89,7 @@
     - add a mock service in spec https://bitbucket.org/coursepark/bln-api/commits/50fa17a710be2103c3bc7f42c6bb456811999b78
 
 ## Node install
+    - cd ~ (go to home directory)
     - which nvm
     - source .nvm/nvm.sh (if "which nvm" says "not found")
     - nvm install {node_version}
