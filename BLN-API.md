@@ -93,3 +93,5 @@
     - which nvm
     - source .nvm/nvm.sh (if "which nvm" says "not found")
     - nvm install {node_version}
+    - nvm use {node_version}
+    - nvm copy-packages system (re-install npm packages)
