@@ -57,6 +57,7 @@
 
 ## NPM & Bower Commands 
     - npm install
+    - npm install --loglevel verbose
     - npm install --msvs-version=2010
     - npm update
     - npm cache clean
