@@ -204,3 +204,6 @@ Notes:
     (to open all ports on Dome9)
     :) fab migrate:dbenv=staging
     :) fab build publish:label=unstable sethosts:staging/app deploy
+
+## checkout a file from a particular commit
+    :) git checkout 559f3d39c7865540755886fd9b0e98bdad83a9ba -- test/routes/participations/workspaces-participations.route.post.spec.js
