@@ -96,3 +96,4 @@
     - nvm install {node_version}
     - nvm use {node_version}
     - nvm copy-packages system (re-install npm packages)
+    - subl ~/.zshrc
