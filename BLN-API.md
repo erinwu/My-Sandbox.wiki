@@ -97,3 +97,4 @@
     - nvm use {node_version}
     - nvm copy-packages system (re-install npm packages)
     - subl ~/.zshrc
+    - npm install grunt-aglio@0.2.0 --loglevel verbose
