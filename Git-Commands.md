@@ -207,3 +207,6 @@ Notes:
 
 ## checkout a file from a particular commit
     :) git checkout 559f3d39c7865540755886fd9b0e98bdad83a9ba -- test/routes/participations/workspaces-participations.route.post.spec.js
+
+## to see what branch what I was before
+    :) git reflog master --date=iso
