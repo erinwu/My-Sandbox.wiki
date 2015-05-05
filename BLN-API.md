@@ -11,6 +11,7 @@
     -  grunt e load-fixture:server will clear and setup your database with the demo server fixture data
     -  grunt e load-fixture:schema will clear and setup your database with only the app schema (no data)
     -  grunt e load-fixture:teardown will completely clear your database of both data and schema
+    -  grunt tabs4life
 
 ## DB Commands
     - grunt e migrate:schema:make:YOUR_NEW_MIGRATION_NAME_HERE
