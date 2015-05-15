@@ -102,4 +102,4 @@
 
 ## other
 
-    - res.json(_.map(rows, function (product) {ViewProductBasic.render(product);}));
+    - res.json(_.map(rows, function (product) {return ViewProductBasic.render(product);}));
