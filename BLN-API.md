@@ -70,7 +70,7 @@
     - clone DB to local
     - 
         update organization set key='blue-yonder-inc' where id=100;
-        update "user" set password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
+        update "user" set username=username||'123',password='$2a$10$YyuEDDp69mmgXmgiVfV9gezJm3lAhb8gs/ly7weeOM8fz8FWB/.I.'
     - 
         select workspace.id, product.id, product.name, class.id, class.name, * 
         from "workspace"
