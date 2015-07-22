@@ -32,7 +32,12 @@
     - cmd using administrator
     - `heroku login` (https://toolbelt.heroku.com/)
     - password: {API key} from https://dashboard-next.heroku.com/account
-    - production: get latest code on master and run `grunt e:bln-api build-acl`
+    - production: 
+        - get latest code on master
+        - `heroku login`
+        - login: erinwu@bluedrop.com
+        - password: {HEROKU_API_TOKEN} from `.env`
+        - run `grunt e:bln-api build-acl`
    
 
 ## Restart DB (computer restart)
