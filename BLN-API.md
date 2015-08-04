@@ -102,6 +102,9 @@
     - nvm install {node_version}
     - nvm use {node_version}
     - subl ~/.zshrc
+    - (each version of node installed through nvm has its own global node_modules, where packages like bower and grunt are installed)
+    - npm install -g grunt-cli
+    - npm install -g bower
     - npm install grunt-aglio@0.2.0 --loglevel verbose
 
 ## other
