@@ -1,6 +1,5 @@
 **Comment commands**
 
-    - vagrant up (enter laptop password)
     - tail -f logs/errorlog
     - sudo service postgresql restart
     - fab localvm clone_latest
@@ -15,10 +14,12 @@
     - sudo start cp-worker
     - sudo service php5-fpm restart
     - fab localvm setup_sphinx
+    - git submodule sync 
+    - git submodule update
 
 **Run Fab/sudo commands**
 
-    vagrant up (if not yet up)
+    vagrant up  (enter laptop password)
     vagrant ssh
     (ignore?)ssh vagrant@192.168.72.129
     cd /vagrant
