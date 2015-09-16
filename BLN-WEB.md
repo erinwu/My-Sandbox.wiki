@@ -3,6 +3,11 @@ Commands
     - node_modules/.bin/bower install
     - npm install -g npm (update npm to the latest version)
 
+Upload Product
+
+    - unzip course and upload to s3 bucket for relevant site
+    - passing the url to the manifest https://blue-yonder-inc.bluedrop.dev:8000/app/product/create
+
 Function toggle
 
     - ?ft=assignment-submission
