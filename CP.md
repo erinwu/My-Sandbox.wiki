@@ -16,6 +16,7 @@
     - fab localvm setup_sphinx
     - git submodule sync 
     - git submodule update
+    - phpunit UpdateTest.php (under the folder; under vagrant)
 
 **Run Fab/sudo commands**
 
