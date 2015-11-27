@@ -112,3 +112,4 @@
 ## other
 
     - res.json(_.map(rows, function (product) {return ViewProductBasic.render(product);}));
+    - http://blnp-2952-staging.s3-website-us-east-1.amazonaws.com/app?organization=ctr
