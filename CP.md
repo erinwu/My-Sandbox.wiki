@@ -6,7 +6,7 @@
     - fab localvm reset_database
     - fab localvm migrate
     - fab localvm migrate:migration_number=478
-    - fab localvm build_translations
+    - fab localvm build_translations:2petnames:sameloginId
     - sudo /etc/init.d/beanstalkd stop
     - sudo /etc/init.d/beanstalkd start
     - sudo stop cp-worker
