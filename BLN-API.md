@@ -37,8 +37,8 @@
         - `heroku login`
         - login: erinwu@bluedrop.com
         - password: {HEROKU_API_TOKEN} from `.env`
-        - run `grunt e:bln-api build-acl`
-        - run `grunt e:staging-bln-api build-acl`
+        - run `time grunt e:bln-api build-acl`
+        - run `time grunt e:staging-bln-api build-acl`
    
 
 ## Restart DB (computer restart)
