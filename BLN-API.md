@@ -39,6 +39,7 @@
         - password: {HEROKU_API_TOKEN} from `.env`
         - run `time grunt e:bln-api build-acl`
         - run `time grunt e:staging-bln-api build-acl`
+        - `heroku logout`
    
 
 ## Restart DB (computer restart)
