@@ -20,8 +20,6 @@
     - grunt e migrate:data:latest
     - grunt e migrate:schema:rollback
     - grunt e load-fixture:teardown (make sure database empty)
-    - grunt env knexmigrate:latest (old)
-    - grunt env knexmigrate:rollback (old)
 
 ## Rebuild ACL tables Commands
     - run `grunt server`
@@ -109,6 +107,13 @@
     - npm install -g grunt-cli
     - npm install -g bower
     - npm install grunt-aglio@0.2.0 --loglevel verbose
+
+## run specs
+
+    - npm test # run all tests (~13m on my machine)
+    - npm run test:routes # only route tests
+    - npm run test:services # only run service tests
+    - npm run test:miscellaneous # run all other tests
 
 ## other
 
