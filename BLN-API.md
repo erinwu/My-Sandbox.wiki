@@ -110,12 +110,10 @@
 
 ## run specs
 
-    - To execute these scripts locally, the database environment variables must be set. To inject the environment variables for your local environment, prefix the script with env $(cat .database.env | xargs), for example env $(cat .database.env | xargs) npm test
-    - npm test # run all tests (~13m on my machine)
-    - npm run test:routes # only route tests
-    - npm run test:services # only run service tests
-    - npm run test:miscellaneous # run all other tests
-
+    - env $(cat .database.dist.env .database.env | xargs) npm test # run all tests (~13m on my machine)
+    - env $(cat .database.dist.env .database.env | xargs) npm run test:routes # only route tests
+    - env $(cat .database.dist.env .database.env | xargs) npm run test:services # only run service tests
+    - env $(cat .database.dist.env .database.env | xargs) npm run test:miscellaneous # run all other tests
 
 ## other
 
