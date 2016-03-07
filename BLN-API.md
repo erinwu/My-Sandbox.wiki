@@ -107,6 +107,7 @@
     - npm install -g grunt-cli
     - npm install -g bower
     - npm install grunt-aglio@0.2.0 --loglevel verbose
+    - sudo xcodebuild -license (if getting the "Agreeing to the Xcode/iOS license... error)
 
 ## run specs
 
