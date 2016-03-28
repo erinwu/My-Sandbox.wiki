@@ -1,6 +1,11 @@
 ## Data to my local erin DB
 
 - cat staging-bln-web-db.sql | psql postgres://postgres:@localhost:5432/erin
+- (create local erin db)
+- name: localDB
+- host: localhost
+- port: 5432
+- username: postgres
 
 ## New DB Repository
 
