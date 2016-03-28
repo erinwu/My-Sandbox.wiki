@@ -1,3 +1,7 @@
+## Data to my local erin DB
+
+- cat staging-bln-web-db.sql | psql postgres://postgres:@localhost:5432/erin
+
 ## New DB Repository
 
     - https://bitbucket.org/coursepark/bln-api-db/overview
