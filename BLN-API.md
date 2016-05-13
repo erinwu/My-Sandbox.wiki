@@ -1,7 +1,11 @@
 ## Commands
     -  grunt server
     -  grunt docs
-    -  grunt test
+    -  npm test # run all tests except for dev/ and db/
+    -  npm test:all # run all tests
+    -  npm run test:routes # only route tests
+    -  npm run test:services # only run service tests
+    -  npm run test:miscellaneous # run all other tests
     -  node_modules/.bin/grunt test:windows
     -  grunt hint
     -  grunt exec:version
