@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [[BLN-API]]
+* [[BLN API v2]]
 * [[Git Commands]]
 * [[CP]]
 * [[BLN-WEB]]
