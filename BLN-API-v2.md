@@ -4,4 +4,8 @@
     - npm run test:dredd -- --names
 
     - npm run start
-    - curl -X POST localhost:3030/v2/learning-activities -v
+    - curl -X POST localhost:3030/v2/learning-activities -v]
+
+    -  npm run build:docs:preview
+    -  npm run build:docs:watch
+    -  npm run publish:docs
