@@ -8,4 +8,4 @@
 
     -  npm run build:docs:preview
     -  npm run build:docs:watch
-    -  npm run publish:docs
+    -  npm run publish:docs // DOT NOT USE
