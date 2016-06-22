@@ -126,3 +126,4 @@
     - res.json(_.map(rows, function (product) {return ViewProductBasic.render(product);}));
     - http://blnp-2952-staging.s3-website-us-east-1.amazonaws.com/app?organization=ctr
     - git commit -m "empty commit to trigger forgetful codeship" --allow-empty when codeship not triggered and no merge since
+    - "Fatal error: connect ECONNREFUSED 127.0.0.1:8880" get the latest DB and re-run scripts
