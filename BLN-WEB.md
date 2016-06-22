@@ -27,3 +27,4 @@ Translation
 Note:
 
     - missing ENV for sass, you would need to run grunt config:sass.
+    - sudo security add-trusted-cert -d -r trustRoot -k "$HOME/Library/Keychains/login.keychain" "dev/ssl/server.crt"
