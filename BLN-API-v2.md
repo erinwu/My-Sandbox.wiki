@@ -12,4 +12,5 @@
 
 ## Notes
 
-    - type filter - https://bitbucket.org/coursepark/bln-api-v2/commits/2f4c57c5dcf400afc53627ceba28bb531e97572a?at=master
+    - type filter: https://bitbucket.org/coursepark/bln-api-v2/commits/2f4c57c5dcf400afc53627ceba28bb531e97572a?at=master
+    - view: https://bitbucket.org/coursepark/bln-api-v2/commits/f186d7fb2043ff498283815b7046f8d9933c077d?at=master
