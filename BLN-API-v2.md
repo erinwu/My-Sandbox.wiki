@@ -2,6 +2,7 @@
     - npm run build:docs
     - npm run test:dredd -- --only "Learning Activities > Learning Activities > Add a learning activity"
     - npm run test:dredd -- --names
+    - npm run generate:fixtures
 
     - npm run start
     - curl -X POST localhost:3030/v2/learning-activities -v]
