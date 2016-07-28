@@ -128,3 +128,4 @@
     - git commit -m "empty commit to trigger forgetful codeship" --allow-empty when codeship not triggered and no merge since
     - "Fatal error: connect ECONNREFUSED 127.0.0.1:8880" get the latest DB and re-run scripts
     - sudo security add-trusted-cert -d -r trustRoot -k "$HOME/Library/Keychains/login.keychain" "ssl/_.bluedrop.dev.crt"
+    - FF browser certificate issue - access https://bln-api.coursepark.dev:9001/organizations/blue-yonder-inc
