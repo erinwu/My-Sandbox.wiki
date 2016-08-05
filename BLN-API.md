@@ -43,6 +43,11 @@
         - run `time grunt e:staging-bln-api build-acl`
         - `heroku logout`
    
+## Fixture Reload button
+
+        - `heroku login`
+        - heroku restart --app blnp-fixture-manager
+        - hit reload fixture button at https://blnp-fixture-manager.herokuapp.com/
 
 ## Restart DB (computer restart)
     - start docker from window menu
