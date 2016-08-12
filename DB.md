@@ -153,3 +153,7 @@ This is the normal way to create a query builder instance if the queryBuilder cl
 
 ## Disable trigger
     * ALTER TABLE cp_user DISABLE TRIGGER ALL
+
+## GET production db link
+
+    * echo $(heroku config:get DATABASE_URL -a bln-api) 
