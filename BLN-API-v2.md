@@ -12,6 +12,12 @@
     -  npm run build:docs:watch // http://localhost:1234/
     -  // DOT NOT USE unless it's intended to modify the online docs npm run publish:docs
 
+
+## ESLint
+
+    - /* eslint-disable max-len */
+    - /* eslint-enable max-len */
+
 ## Notes
 
     - type filter: https://bitbucket.org/coursepark/bln-api-v2/commits/2f4c57c5dcf400afc53627ceba28bb531e97572a?at=master
