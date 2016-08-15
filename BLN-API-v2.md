@@ -2,7 +2,7 @@
     - npm run build:docs
     - npm run test:dredd -- --only "Learning Activities > Learning Activities > Add a learning activity"
     - npm run test:dredd -- --names
-    - npm run test:mocha
+    - npm run test:mocha -- --bail or -b
     - npm run generate:fixtures
 
     - npm run start
