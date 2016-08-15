@@ -12,6 +12,7 @@
     -  npm run build:docs:watch // http://localhost:1234/
     -  // DOT NOT USE unless it's intended to modify the online docs npm run publish:docs
 
+    - npm run update:dependencies
 
 ## ESLint
 
