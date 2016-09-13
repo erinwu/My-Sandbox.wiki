@@ -14,6 +14,10 @@
 
     - npm run update:dependencies
 
+## Debugging tool
+
+    - .tap(console.log)
+
 ## ESLint
 
     - /* eslint-disable max-len */
