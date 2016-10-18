@@ -107,6 +107,7 @@
     - add a mock service in spec https://bitbucket.org/coursepark/bln-api/commits/50fa17a710be2103c3bc7f42c6bb456811999b78
     - certificate https://bitbucket.org/coursepark/bln-api/pull-requests/1058/blnp-2604-add-dreambuilder-certificate-for/diff
     - acl https://bitbucket.org/coursepark/bln-api/pull-requests/1091/blnp-2776-fix-providers-adding-class
+    - user notification: https://bitbucket.org/coursepark/bln-api/pull-requests/2179
 
 ## Node install
     - (on any branch) 
