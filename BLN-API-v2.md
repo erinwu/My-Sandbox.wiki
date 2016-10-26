@@ -14,9 +14,10 @@
 
     - npm run update:dependencies
 
-## Debugging tool
+## Debugging
 
     - .tap(console.log)
+    - when seeing "[ERROR] Cannot update because of dirty state in database/", cd to database and do a "git checkout ."
 
 ## ESLint
 
