@@ -18,6 +18,7 @@
 
     - .tap(console.log)
     - when seeing "[ERROR] Cannot update because of dirty state in database/", cd to database and do a "git checkout ."
+    - when seeing "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.", run `sudo xcodebuild -license` to agree
 
 ## ESLint
 
