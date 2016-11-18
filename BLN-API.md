@@ -109,6 +109,7 @@
     - acl https://bitbucket.org/coursepark/bln-api/pull-requests/1091/blnp-2776-fix-providers-adding-class
     - user notification: https://bitbucket.org/coursepark/bln-api/pull-requests/2179
     - missing statements & program completion: https://bitbucket.org/coursepark/bln-api/pull-requests/2187/blnp-5801-create-missing-statements-for/diff
+    - resource-due cron task removal: https://bitbucket.org/coursepark/bln-api/pull-requests/2230/blnp-5903-remove-taskresourceduenotifier/diff
 
 ## Node install
     - (on any branch) 
