@@ -39,7 +39,7 @@
         - `heroku login`
         - login: erinwu@bluedrop.com
         - password: {HEROKU_API_TOKEN} from `.env`
-        - run `time grunt e:bln-api build-acl`
+        - run `**WarningProductionHalted": time grunt e:bln-api build-acl**`
         - run `time grunt e:staging-bln-api build-acl`
         - `heroku logout`
    
@@ -110,6 +110,7 @@
     - user notification: https://bitbucket.org/coursepark/bln-api/pull-requests/2179
     - missing statements & program completion: https://bitbucket.org/coursepark/bln-api/pull-requests/2187/blnp-5801-create-missing-statements-for/diff
     - resource-due cron task removal: https://bitbucket.org/coursepark/bln-api/pull-requests/2230/blnp-5903-remove-taskresourceduenotifier/diff
+    - webhook removal: https://bitbucket.org/coursepark/bln-api/pull-requests/2227/3-blnp-5865-remove-post-learning-records/diff
 
 ## Node install
     - (on any branch) 
