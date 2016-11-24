@@ -3,6 +3,7 @@
 * [[BLN-API]]
 * [[BLN API v2]]
 * [[Git Commands]]
+* [[BLN Reporting]]
 * [[CP]]
 * [[BLN-WEB]]
 * [[BLN-Scorm-engine-java]]
