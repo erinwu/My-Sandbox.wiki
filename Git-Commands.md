@@ -210,3 +210,8 @@ Notes:
 
 ## to see what branch what I was before
     :) git reflog master --date=iso
+
+## Node
+
+    - nvm install 6.9.0
+    - nvm use 6.9.0
