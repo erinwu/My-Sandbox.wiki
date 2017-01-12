@@ -215,3 +215,6 @@ Notes:
 
     - nvm install 6.9.0
     - nvm use 6.9.0
+## passphrase
+
+    - ssh-add -K ~/.ssh/ida_rsa
