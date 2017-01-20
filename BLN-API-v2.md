@@ -1,5 +1,4 @@
 ## Commands
-    - npm run build:docs
     - npm run test:dredd -- --only "Learning Activities > Learning Activities > Add a learning activity"
     - npm run test:dredd -- --names
     - npm run test:mocha (retain database information, run npm run test:mocha -- --bail)
