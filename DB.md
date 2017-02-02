@@ -94,6 +94,12 @@
 ## some useful script
 
     * add course and bundle - https://github.com/CoursePark/coursepark/pull/914
+    select "grouping"."id",
+          json_array_elements(("statement"."statement"#>'{context,contextActivities,grouping}')::JSON)#>>'{id}'
+    from "statement"
+    left JOIN JSON_TO_RECORDSET(("statement"."statement"#>'{context,contextActivities,grouping}')::JSON)
+	AS grouping("id" TEXT, "objectType" TEXT) ON 1 = 1
+    where "statementId"= '4018942e-7f35-4097-928a-5bccd5fe426
 
 ## insert statement
 
