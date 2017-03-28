@@ -1,10 +1,12 @@
 ## Commands
     - npm run start
+    - npm run start:watch
     - npm run lint -- --fix
     - npm run build:docs should run without error
     - npm run build:docs:preview should launch browser with docs
     - npm run build:docs:watch
 
 ## Notes
+    - https://jwt.io/
     - curl http://localhost:3040/api/user-forms/10000
     
