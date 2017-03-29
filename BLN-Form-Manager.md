@@ -5,6 +5,8 @@
     - npm run build:docs should run without error
     - npm run build:docs:preview should launch browser with docs
     - npm run build:docs:watch
+    - scripts/load-database.sh
+    - scripts/dredd.sh
 
 ## Notes
     - https://jwt.io/
