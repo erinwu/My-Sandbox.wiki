@@ -5,6 +5,9 @@
     - (start docker container in Kitematic)
     - make <orgKey>
 
+## Make
+    - 0:00 on Production; 0:40 on QC
+
 ## Push to QC
 
     - git fetch && git checkout qc
