@@ -12,6 +12,7 @@
 
     - git fetch && git checkout qc
     - git reset --hard origin/BLNP-xxx_branch_name
+    - git commit -m "empty commit to trigger forgetful codeship" --allow-empty
     - git push origin qc --force-with-lease
     - heroku logs -a qc-bln-report -t
 
