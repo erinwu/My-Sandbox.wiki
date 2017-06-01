@@ -20,6 +20,7 @@
     - when seeing "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.", run `sudo xcodebuild -license` to agree
     - see certificate issue on browsers, access "https://bln-api-v2.bluedrop.dev:3030/v2/ping" and add the certificate
     - .after({find: (hook) => console.log(hook.result)})
+    - app.feathers.service('/classes').after({find: (hook) => console.log(hook.result)});
 
 ## ESLint
 
