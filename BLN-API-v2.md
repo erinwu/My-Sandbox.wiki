@@ -29,7 +29,7 @@
 
 ## Notes
 
-    - switch to paginated: https://bitbucket.org/coursepark/bln-api-v2/pull-requests/398
+    - switch to paginated: https://bitbucket.org/coursepark/bln-api-v2/pull-requests/418
     - type filter: https://bitbucket.org/coursepark/bln-api-v2/commits/2f4c57c5dcf400afc53627ceba28bb531e97572a?at=master
     - view: https://bitbucket.org/coursepark/bln-api-v2/commits/f186d7fb2043ff498283815b7046f8d9933c077d?at=master
     - move to internal service: https://bitbucket.org/coursepark/bln-api-v2/commits/78c03f3124fb02fcbab394873977c8fbeea91bc5
