@@ -155,6 +155,10 @@ This is the normal way to create a query builder instance if the queryBuilder cl
     * SELECT merge_accounts('primaryemail@domain.com', 'duplicateaccount@domain.com');
     * RAISE NOTICE 'newPosition = %, currentPosition = %, givenItemId = %', newPosition, currentPosition, givenItemId;
     * RAISE EXCEPTION 'newPosition = %, currentPosition = %, givenItemId = %, lastItemPositionToMove = %, lastItemPositionToUpdate = %, ', newPosition, currentPosition, givenItemId, lastItemPositionToMove, lastItemPositionToUpdate;
+
+## psql
+    * psql postgres://blnapi:blnapi@postgres.bluedrop.dev/blnapi
+    * \q
 	
 
 ## Disable trigger
