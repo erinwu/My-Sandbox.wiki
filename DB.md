@@ -158,7 +158,7 @@ This is the normal way to create a query builder instance if the queryBuilder cl
 
 ## psql
     * psql postgres://blnapi:blnapi@postgres.bluedrop.dev/blnapi
-    * \q
+    * blnapi=# \q
 	
 
 ## Disable trigger
