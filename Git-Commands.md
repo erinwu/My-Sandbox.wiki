@@ -5,7 +5,7 @@
     $ git config --global user.email "erin@coursepark.com"
     $ git config --global color.ui true
 
-##Add/commit the change
+## Add/commit the change
     :> git status
     :> git diff
     :> git add {filename} OR :> git add .	 (add everything)
@@ -13,7 +13,7 @@
     :> git log (show where the commit is)
     :> git push (push to GitHub)
 
-##Branch
+## Branch
     :>git checkout –b erin_sandbox			(added -b to create a new branch)
     :>git add .                                         (use git add -u to add the deleted files)
     :>git status					(check status)
@@ -42,10 +42,11 @@
     :>git push
     :>git branch -d erin_sandbox	                 (delete branch)
 
-Notes:  
+Notes:
+ 
     1. git update = git pull & git rebase origin/master & git rebase origin/qa & git rebase origin/stable
 
-##Conflict on branch commit when rebasing:
+## Conflict on branch commit when rebasing:
     :>git status			  	(to know which file has the conflict)
     (modify the file; added another person’s modify to mine)
     :>git add {fielname}
@@ -53,7 +54,7 @@ Notes:
     :>git rebase –continue  		  	(continue the previous rebase process)
     :>git push
 
-##Conflict on branch commit when merging (have pushed to Github):
+## Conflict on branch commit when merging (have pushed to Github):
     found out which file has conflicts on the merging return messages
     edit the file
     :>git add {fielname}
@@ -61,7 +62,7 @@ Notes:
     :>git ci -m ""
     Once commit, the merging transaction will be completed.
 
-##Push my branch to github
+## Push my branch to github
     :>git push origin erin_473 (first time to create the branch in repository)
 
 ##migrate all code to staging (code only)
@@ -77,7 +78,7 @@ Notes:
     :>git merge origin/master
     :>git push
 
-##Hot fixes on QA and Stable:
+## Hot fixes on QA and Stable:
     (on master branch)
     :>git co qa (or stable)
     :>git cherry-pick {hashnum}  e.g. e320fb8aa2e8d1e86f7c479e86dc451e42fa0741
@@ -93,7 +94,7 @@ Notes:
     :>git log					(should see the commit to be brought over to Stable)
     :>git push					(push to both Master and Stable)
 
-##Hot fixes on Stable only:
+## Hot fixes on Stable only:
     :>git checkout stable
     (edit the file)
     :>git add.
@@ -104,45 +105,45 @@ Notes:
     :>git rebase origin/stable
     :>git push
 
-##Updating the Virtual Machine
+## Updating the Virtual Machine
     :> cd ~/updates
     :> ./update.sh
 
-##Restore unstaging filess (not yet git add .)
+## Restore unstaging filess (not yet git add .)
     :> git checkout – {filename}    	  	(restores hello.rb to the version in the index)
     :> git checkout HEAD {filename}           	(restore hello.rb to the version in the HEAD revision)
     :> git checkout master app/mockups/course_uploader.html
 
-##Revert staging files (after git add .)
+## Revert staging files (after git add .)
     :>git reset {filename}
     :> git reset --hard HEAD
 
-##Undo the last commit
+## Undo the last commit
     :> git reset --soft HEAD^   
     :> edit
     :> git commit -a -c ORIG_HEAD (and then # out the commit message)
 
-##pull wrong branch to master  ( on master, I did git pull origin CP-111)
+## pull wrong branch to master  ( on master, I did git pull origin CP-111)
     :> git reset --hard origin/master
 
-##Update my working directory (update all branches)
+## Update my working directory (update all branches)
     :> cd ~/sites/coursepark/scripts/git
     :>git stash
     :>git update
     :>git stash apply
     :>git stash drop
 
-##Hard update after each iteration
+## Hard update after each iteration
     :>git checkout stable
     :>git fetch
     :>git reset --hard origin/stable
 
-##Update submodule##  (submodules don't bring in the latest version when switching branches)
+## Update submodule##  (submodules don't bring in the latest version when switching branches)
     run the following commands under ~/sites/coursepark   
     :>git submodule sync 
     :>git submodule update
 
-##Wrong submodule in the branch## 
+## Wrong submodule in the branch## 
     go into master and see what commit it is currently referencing
     switch back to your branch
     cd vendor/puppet and checkout that exact commit
@@ -150,13 +151,13 @@ Notes:
     add vendor/puppet
     git commit
 
-##to revert the push##
+## to revert the push##
     **(not to use this unless it's very necessary; and only use it when nobody makes any commit in-between)**
     (after done this, send out an email to ask everyone to reset their master branch)
     :>git push -f origin HEAD~1:cp-2182_paid_course_2_buttons    (~1 means to revert one push)
     :>git reset --hard origin/cp-2182_paid_course_2_buttons
 
-##Pull Request on GitHub##
+## Pull Request on GitHub##
     :)git push origin {branch_name}
     on Github, switch the branch
     "Pull Request"
