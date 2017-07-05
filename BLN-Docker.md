@@ -10,7 +10,7 @@
 * npm run db-reset-prod -- public or npm run db-reset-prod -- public 2017-06-20T18:59
 
 # re-create a new db container
-* docker rm -f <container-name>
+* docker rm -f <container-name> -- docker rm -f blndocker_postgres_1 or docker rm -f bln-api-postgres-test
 * docker-compose up -d postgres
 * npm run acl-build
 
