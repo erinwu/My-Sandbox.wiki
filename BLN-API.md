@@ -103,6 +103,12 @@
     - If it's a route test that needs AWS_SECRET_ACCESS_KEY, then it needs to be set in test/routes/env.js
     - If it's NOT a route test, then that test needs to set AWS_SECRET_ACCESS_KEY itself and unset it after the test
 
+# disable QC nightly DB refresh
+    - https://dashboard.heroku.com/apps/qc-bln-api/resources
+    - Addon: Heroku Scheduler  (https://scheduler.heroku.com/dashboard)
+    - Click Edit
+    - comment that out with "# cat package.json ..."
+
 ## useful links:
     - switch to pagination - https://bitbucket.org/coursepark/bln-api/pull-requests/1719/5-blnp-4154-apply-pagination-to-api/diff
     - add a mock service in spec https://bitbucket.org/coursepark/bln-api/commits/50fa17a710be2103c3bc7f42c6bb456811999b78
