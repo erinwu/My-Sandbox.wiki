@@ -2,7 +2,7 @@
 * docker-compose ps // get a list of containerss or use Kitematic
 * docker-compose up -d // get every containers up
 * docker-compose logs bln-api // check logs
-* docker-compose stop postgres; docker-compose rm -vf postgres // to remove a particular container
+* docker-compose stop postgres; docker-compose rm -vf postgres // to remove a particular container (when we are changing versions of postgres (that shouldn't happen often) or if you think the database is corrupted in some way)
 
 # get latest Production DB to local
 * ls dump // to get a list of file name (don’t copy the file name using Finder because it changes : to /)
