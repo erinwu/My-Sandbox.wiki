@@ -13,3 +13,9 @@
 * delete postgres container
 * docker-compose up -d postgres
 * npm run acl-build
+
+# clean docker
+* docker-compose up -d -- everything is up
+* docker rm $(docker ps -aq) -- command that removes everything, but the command fails (doesn't remove) for things that are currently running
+* docker rmi $(docker images -q)
+* docker volume prune -f
