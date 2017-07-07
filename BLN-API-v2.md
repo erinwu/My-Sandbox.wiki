@@ -1,8 +1,9 @@
 ## Commands
     - npm run test:dredd -- --only "Learning Activities > Learning Activities > Add a learning activity"
     - npm run test:dredd -- --names
-    - npm run test:mocha (retain database information, run npm run test:mocha -- --bail)
+    - npm run test:unit (retain database information, run npm run test:unit -- --bail)
     - npm run generate:fixtures
+    - npm run lint
 
     - npm run start
     - curl -X POST localhost:3030/v2/learning-activities -v]
