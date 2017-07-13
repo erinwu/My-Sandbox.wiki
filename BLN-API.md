@@ -123,6 +123,7 @@
     - (on any branch) 
     - nvm install {node_version}
     - nvm use {node_version}
+    - npm prune && npm update && npm rebuild
     - subl ~/.zshrc
     - (each version of node installed through nvm has its own global node_modules, where packages like bower and grunt are installed)
     - npm install -g grunt-cli
