@@ -109,6 +109,10 @@
     - Click Edit
     - comment that out with "# cat package.json ..."
 
+# manually run a QC DB refresh
+    - heroku run bash --size performance-l -a qc-bln-api
+    - cat package.json | grep -v aglio | grep -v ngrok > package.json2 && mv package.json2 package.json && unset NODE_ENV && npm install && grunt heroku-scale-app:qc-bln-api:0 && grunt heroku-scale-app:qc-bln-scormengine:0 && grunt heroku-db-copy:bln-api-follower:qc-bln-api && grunt heroku-scale-app:qc-bln-api:1 && grunt heroku-scale-app:qc-bln-scormengine:1 && grunt build-ac
+
 ## useful links:
     - switch to pagination - https://bitbucket.org/coursepark/bln-api/pull-requests/1719/5-blnp-4154-apply-pagination-to-api/diff
     - add a mock service in spec https://bitbucket.org/coursepark/bln-api/commits/50fa17a710be2103c3bc7f42c6bb456811999b78
