@@ -111,7 +111,7 @@
 
 # manually run a QC DB refresh
     - heroku run bash --size performance-l -a qc-bln-api
-    - cat package.json | grep -v aglio | grep -v ngrok > package.json2 && mv package.json2 package.json && unset NODE_ENV && npm install && grunt heroku-scale-app:qc-bln-api:0 && grunt heroku-scale-app:qc-bln-scormengine:0 && grunt heroku-db-copy:bln-api-follower:qc-bln-api && grunt heroku-scale-app:qc-bln-api:1 && grunt heroku-scale-app:qc-bln-scormengine:1 && grunt build-ac
+    - cat package.json | grep -v aglio | grep -v ngrok > package.json2 && mv package.json2 package.json && unset NODE_ENV && npm install && grunt heroku-scale-app:qc-bln-api:0 && grunt heroku-scale-app:qc-bln-scormengine:0 && grunt heroku-db-copy:bln-api-follower:qc-bln-api && grunt heroku-scale-app:qc-bln-api:1 && grunt heroku-scale-app:qc-bln-scormengine:1 && grunt build-acl
 
 ## useful links:
     - switch to pagination - https://bitbucket.org/coursepark/bln-api/pull-requests/1719/5-blnp-4154-apply-pagination-to-api/diff
