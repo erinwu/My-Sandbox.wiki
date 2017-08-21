@@ -1,5 +1,7 @@
 ## DB
     - docker run --name bln-form-manager-postgres -p 1234:5432 -e POSTGRES_USER=bdq -e POSTGRES_PASSWORD=bdq -d postgres:9.5
+    - scripts/load-database.sh
+    - npm run load:fixtures
 
 ## Commands
     - npm run start
@@ -8,8 +10,6 @@
     - npm run build:docs should run without error
     - npm run build:docs:preview should launch browser with docs
     - npm run build:docs:watch
-    - npm run load:fixtures
-    - scripts/load-database.sh
     - scripts/dredd.sh
 
 ## Notes
