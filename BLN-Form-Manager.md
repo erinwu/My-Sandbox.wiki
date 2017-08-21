@@ -1,3 +1,6 @@
+## DB
+    - docker run --name bln-form-manager-postgres -p 1234:5432 -e POSTGRES_USER=bdq -e POSTGRES_PASSWORD=bdq -d postgres:9.5
+
 ## Commands
     - npm run start
     - npm run start:watch
