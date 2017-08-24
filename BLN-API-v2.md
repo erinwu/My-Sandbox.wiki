@@ -22,6 +22,7 @@
     - see certificate issue on browsers, access "https://bln-api-v2.bluedrop.dev:3030/v2/ping" and add the certificate
     - .after({find: (hook) => console.log(hook.result)})
     - app.feathers.service('/classes').after({find: (hook) => console.log(hook.result)});
+    - see log on v2 gateway
 
 ## ESLint
 
