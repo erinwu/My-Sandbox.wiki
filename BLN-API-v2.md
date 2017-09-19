@@ -23,6 +23,7 @@
     - .after({find: (hook) => console.log(hook.result)})
     - app.feathers.service('/classes').after({find: (hook) => console.log(hook.result)});
     - see log on v2 gateway
+    - const util = require('util');console.log(util.inspect(rows, false, null));
 
 ## ESLint
 
