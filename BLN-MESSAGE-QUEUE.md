@@ -1,2 +1,2 @@
 ## Check a list of the waiting-for-processing messages and messages already be processed
-    -  some stats of the local RabbitMQ system by visiting: rabbitmq.bluedrop.dev:15672 . The login details are from the connection parameters in the config/default.js file or from the bln-docker project
+    -  some stats of the local RabbitMQ system by visiting: rabbitmq.bluedrop.dev:15672 . The login details https://bitbucket.org/coursepark/bln-api-v2/src/e22146cb9b46ce6a489aebcab35d428f2cf527a3/config/default.js?at=master&fileviewer=file-view-default
