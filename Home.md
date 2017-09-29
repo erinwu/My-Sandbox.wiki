@@ -6,7 +6,7 @@
 * [[BLN Reporting]]
 * [[BLN Form Manager]]
 * [[BLN-Docker]]
-* [[BLN-MESSAGE-QUEUE]]
+* [[BLN-Message-Queue]]
 * [[CP]]
 * [[BLN-WEB]]
 * [[BLN-Scorm-engine-java]]
