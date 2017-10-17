@@ -62,6 +62,10 @@ Notes:
     :>git ci -m ""
     Once commit, the merging transaction will be completed.
 
+## Conflict using local or remote:
+    git checkout --ours .
+    git checkout --theirs .
+
 ## Push my branch to github
     :>git push origin erin_473 (first time to create the branch in repository)
 
