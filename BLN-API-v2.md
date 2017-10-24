@@ -14,6 +14,8 @@
 
     - npm run update:dependencies
 
+    - DEBUG=* npm run start
+
 ## Debugging
 
     - .tap(console.log)
