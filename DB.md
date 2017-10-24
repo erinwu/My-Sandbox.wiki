@@ -168,6 +168,7 @@ This is the normal way to create a query builder instance if the queryBuilder cl
 
     * echo $(heroku config:get DATABASE_URL -a bln-api) 
     * heroku config:get DATABASE_URL -a qc-bln-api   (get qc DB link)
+    * heroku config:get DATABASE_URL -a qc-bln-report
 
 ## Tools
 
