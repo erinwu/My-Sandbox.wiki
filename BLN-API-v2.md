@@ -14,6 +14,7 @@
 
     - npm run update:dependencies
 
+    - DEBUG=bln:* npm run start
     - DEBUG=* npm run start
 
 ## Debugging
