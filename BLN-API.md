@@ -142,6 +142,10 @@
     - env $(cat .database.dist.env .database.env | xargs) npm run test:services # only run service tests
     - env $(cat .database.dist.env .database.env | xargs) npm run test:miscellaneous # run all other tests
 
+## QC logs
+
+    - heroku logs -a qc-bln-api -t
+
 ## other
 
     - res.json(_.map(rows, function (product) {return ViewProductBasic.render(product);}));
