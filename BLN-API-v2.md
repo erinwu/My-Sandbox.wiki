@@ -20,6 +20,7 @@
 ## Debugging
 
     - .tap(console.log)
+    - BLN_API_BRANCH=dredd-test-error BLN_API_REMOTE_NAME=dredd-test-errir npm run test
     - when seeing "[ERROR] Cannot update because of dirty state in database/", cd to database and do a "git checkout ."
     - when seeing "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.", run `sudo xcodebuild -license` to agree
     - see certificate issue on browsers, access "https://bln-api-v2.bluedrop.dev:3030/v2/ping" and add the certificate
