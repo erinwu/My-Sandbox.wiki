@@ -1,5 +1,6 @@
 # container related
 * docker-compose ps // get a list of containerss or use Kitematic
+* docker-compose pull  // get latest image
 * docker-compose up -d // get every containers up
 * docker-compose logs bln-api // check logs
 * docker-compose stop postgres; docker-compose rm -vf postgres // to remove a particular container (when we are changing versions of postgres (that shouldn't happen often) or if you think the database is corrupted in some way)
