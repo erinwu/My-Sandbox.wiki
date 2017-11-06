@@ -20,3 +20,7 @@
 * docker rm $(docker ps -aq) -- command that removes everything, but the command fails (doesn't remove) for things that are currently running
 * docker rmi $(docker images -q)
 * docker volume prune -f
+
+# Error on docker-compose up -d
+* lsof -i -P -n | grep 3032  // if the port is being used
+* kill -9 63913
