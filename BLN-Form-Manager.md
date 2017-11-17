@@ -15,4 +15,5 @@
 ## Notes
     - https://jwt.io/
     - curl http://localhost:3040/api/user-forms/10000
+    - move a service to helper: https://bitbucket.org/coursepark/bln-form-manager/pull-requests/278/move-user-creation-logic-into-helper/diff
     
