@@ -7,3 +7,8 @@
 
 ## Check a list of the waiting-for-processing messages and messages already be processed
     -  rabbitmq.bluedrop.dev:15672 (bln-rabbit)
+
+## When working on local without internet
+    - https://bitbucket.org/coursepark/bln-message-queue-topology/pull-requests/
+    - npm run server
+    - replace v2 .env those lines
