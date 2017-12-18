@@ -25,5 +25,8 @@
 * lsof -i -P -n | grep 3032  // if the port is being used
 * kill -9 63913
 
+# when local not connecting to docker
+* › ./scripts/local-setup.bash
+
 # Links
 * add new env (besides adding to all environments): https://bitbucket.org/coursepark/bln-docker/pull-requests/51
