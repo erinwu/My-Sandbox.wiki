@@ -227,3 +227,8 @@ Notes:
 ## passphrase
 
     - ssh-add -K ~/.ssh/ida_rsa
+
+## always ignore a file
+
+    git config --global core.excludesfile ~/.gitignore_global
+    echo ".DS_Store" >> ~/.gitignore_global
