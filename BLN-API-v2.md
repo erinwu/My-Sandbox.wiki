@@ -40,3 +40,9 @@
     - type filter: https://bitbucket.org/coursepark/bln-api-v2/commits/2f4c57c5dcf400afc53627ceba28bb531e97572a?at=master
     - view: https://bitbucket.org/coursepark/bln-api-v2/commits/f186d7fb2043ff498283815b7046f8d9933c077d?at=master
     - move to internal service: https://bitbucket.org/coursepark/bln-api-v2/commits/78c03f3124fb02fcbab394873977c8fbeea91bc5
+
+## codeship testing using a particular v1 branch
+    - add the following to scripts/codeship/test.sh
+        # TODO remove these once the branch is merged
+        export BLN_API_BRANCH=BLNP-8289_session_table
+        export BLN_API_REMOTE_NAME=BLNP-8289_session_table
