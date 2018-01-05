@@ -232,3 +232,8 @@ Notes:
 
     git config --global core.excludesfile ~/.gitignore_global
     echo ".DS_Store" >> ~/.gitignore_global
+
+## after re-base
+
+    git fetch origin
+    git reset --hard origin/<branch-name>
