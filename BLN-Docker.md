@@ -21,6 +21,11 @@
 * docker rmi $(docker images -q)
 * docker volume prune -f
 
+
+# to clean up (2)
+* docker-compose down
+* docker-compose up -d postgres
+
 # Error on docker-compose up -d
 * lsof -i -P -n | grep 3032  // if the port is being used
 * kill -9 63913
