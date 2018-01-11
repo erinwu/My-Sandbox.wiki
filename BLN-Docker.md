@@ -23,6 +23,7 @@
 
 
 # to clean up (2)
+* docker volume rm $(docker volume ls -qf dangling=true)    // remove unused volume
 * docker-compose down
 * docker-compose up -d postgres
 
