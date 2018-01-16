@@ -21,8 +21,10 @@
 * docker rmi $(docker images -q)
 * docker volume prune -f
 
+# clean docker volume
+* https://github.com/chadoe/docker-cleanup-volumes
 
-# to clean up (2)
+# removing dangling volumes only
 * docker volume rm $(docker volume ls -qf dangling=true)    // remove unused volume
 * docker-compose down
 * docker-compose up -d postgres
