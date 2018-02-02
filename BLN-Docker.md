@@ -1,6 +1,7 @@
 # container related
 * docker-compose ps // get a list of containerss or use Kitematic
 * docker-compose pull  // get latest image
+* docker run --name bln-api-postgres-test -p 5434:5432 -e POSTGRES_USER=blnapi -e POSTGRES_DB=blnapi -e POSTGRES_PASSWORD=blnapi -d bluedrop360/postgres-ephemeral:9.5-postgis
 * docker-compose up -d // get every containers up
 * docker-compose logs bln-api // check logs
 * docker-compose stop postgres; docker-compose rm -vf postgres // to remove a particular container (when we are changing versions of postgres (that shouldn't happen often) or if you think the database is corrupted in some way)
