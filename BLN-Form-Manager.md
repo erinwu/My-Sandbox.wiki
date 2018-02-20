@@ -5,8 +5,6 @@
     - npm run load:fixtures
 
 ## Commands
-    - npm run load:database
-    - npm run load:fixtures
     - npm run start
     - npm run start:watch
     - npm run lint -- --fix
