@@ -7,6 +7,7 @@
 * [[BLN Form Manager]]
 * [[BLN-Docker]]
 * [[BLN-Message-Queue]]
+* [[Kibana Logs]]
 * [[CP]]
 * [[BLN-WEB]]
 * [[BLN-Scorm-engine-java]]
