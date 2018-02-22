@@ -16,10 +16,10 @@
     - git push origin qc --force-with-lease
     - heroku logs -a qc-bln-report -t
 
-## Test on QC
+## Test
 
-    - https://ctr.bluedrop.io/app-qc
-    - member userId: 18524
+    - https://ctr.bluedrop.io/app-qc member userId: 18524
+    - http://ctr.bluedrop.test/app/admin/reports/employer-report kelli.lambe@workplacenl.ca
 
 # Error Logs
 
