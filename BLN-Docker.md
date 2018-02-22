@@ -37,5 +37,11 @@
 # when local not connecting to docker
 * › ./scripts/local-setup.bash
 
+# create a new docker container for a new project
+* in bln-notification directory - docker build -t bluedrop360/bln-notification . to build an image on local
+* (docker run and docker-compose up will look locally for images with the tag bluedrop360/bln-notification or bluedrop360/bln-notification:latest and then if not found will pull from the docker hub repo)
+* docker-compose up -d bln-notification in the bln-docker directory
+* bln-notification container should appear on your docker list
+
 # Links
 * add new env (besides adding to all environments): https://bitbucket.org/coursepark/bln-docker/pull-requests/51
