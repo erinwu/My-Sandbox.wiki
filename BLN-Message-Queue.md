@@ -6,7 +6,13 @@
         - src / topology / queues / user.js
 
 ## Check a list of the waiting-for-processing messages and messages already be processed
-    -  rabbitmq.bluedrop.dev:15672 (bln-rabbit)
+    -  http://rabbitmq.bluedrop.test:15672/#/queues (bln-rabbit)
+    - (QC) https://dashboard.heroku.com/apps/qc-bln-api
+        - click the CloudAMQP addon
+        - RabbitMQ Manager in the top right
+
+## Check a list of the waiting-for-processing messages and messages already be processed
+    -  http://rabbitmq.bluedrop.test:15672/#/queues (bln-rabbit)
 
 ## When working on local without internet
     - https://bitbucket.org/coursepark/bln-message-queue-topology/pull-requests/
