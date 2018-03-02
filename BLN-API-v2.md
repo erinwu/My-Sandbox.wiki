@@ -28,6 +28,7 @@
     - app.feathers.service('/classes').after({find: (hook) => console.log(hook.result)});
     - see log on v2 gateway
     - const util = require('util');console.log(util.inspect(rows, false, null));
+    - disable connecting to v1 DB: comment out "include "utils/fetch-database.sh"" in scripts/utils/test-common.sh
 
 ## ESLint
 
