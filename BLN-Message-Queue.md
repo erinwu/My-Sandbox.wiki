@@ -18,3 +18,6 @@
     - https://bitbucket.org/coursepark/bln-message-queue-topology/pull-requests/
     - npm run server
     - replace v2 .env those lines
+
+## Notes
+    - `killall node`
