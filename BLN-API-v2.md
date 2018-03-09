@@ -16,6 +16,7 @@
 
     - DEBUG=bln:* npm run start
     - DEBUG=* npm run start
+    - DEBUG=* npm -ddd run start:api
 
 ## Debugging
 
