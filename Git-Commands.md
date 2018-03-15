@@ -222,7 +222,7 @@ Notes:
     - nvm use 6.9.0
 # Npm
 
-    - npm update && npm prune
+    - `npm install --save ...` // updates libraries to the latest
 
 ## passphrase
 
