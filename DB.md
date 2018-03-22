@@ -170,6 +170,13 @@ This is the normal way to create a query builder instance if the queryBuilder cl
     * heroku config:get DATABASE_URL -a qc-bln-api   (get qc DB link)
     * heroku config:get DATABASE_URL -a qc-bln-report
 
+# Password
+
+    CREATE EXTENSION pgcrypto;
+    INSERT INTO "userPassword" ("userId", "password")
+    VALUES (464, CRYPT('tennis', GEN_SALT('bf', 10)))
+    ;
+
 # QC nightly refresh
 
     * https://bitbucket.org/coursepark/bln-util-server/src/a224f99715c0e636ad7ffb826bcf945a15018330/docker-compose.yml?at=master&fileviewer=file-view-default around line 183 `qc-content-sync:`
