@@ -142,9 +142,10 @@
     - env $(cat .database.dist.env .database.env | xargs) npm run test:services # only run service tests
     - env $(cat .database.dist.env .database.env | xargs) npm run test:miscellaneous # run all other tests
 
-## QC logs
+## QC Heroku environment variables
 
-    - heroku logs -a qc-bln-api -t
+    - https://dashboard.heroku.com/apps/qc-bln-api/settings
+
 
 ## other
 
