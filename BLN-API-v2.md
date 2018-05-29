@@ -18,6 +18,9 @@
     - DEBUG=* npm run start
     - DEBUG=* npm -ddd run start:api
 
+## Scheduled notification
+   - ./scripts/start-scheduled-notification.sh "offering-upcoming-training-reminder-for-learner"
+
 ## Debugging
 
     - .tap(console.log)
