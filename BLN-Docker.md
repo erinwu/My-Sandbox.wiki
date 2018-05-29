@@ -1,5 +1,6 @@
 # bln-console
-* refresh container for a project: npm run {service}  e.g. npm run web or npm run proxy
+* refresh proxy container - npm run proxy
+* get new container for a project: delete container and bln {service} up (e.g. bln web up)
 
 # container related
 * docker-compose ps // get a list of containerss or use Kitematic
