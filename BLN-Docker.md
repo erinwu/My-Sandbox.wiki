@@ -1,3 +1,6 @@
+# bln-console
+* new docker on a project: npm run {service}  e.g. npm run web or npm run proxy
+
 # container related
 * docker-compose ps // get a list of containerss or use Kitematic
 * docker-compose pull  // get latest image
