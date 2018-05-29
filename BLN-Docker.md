@@ -1,5 +1,5 @@
 # bln-console
-* new docker on a project: npm run {service}  e.g. npm run web or npm run proxy
+* refresh container for a project: npm run {service}  e.g. npm run web or npm run proxy
 
 # container related
 * docker-compose ps // get a list of containerss or use Kitematic
