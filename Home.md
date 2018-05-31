@@ -2,6 +2,7 @@
 
 * [[BLN-API]]
 * [[BLN API v2]]
+* [[BLN Notification]]
 * [[Git Commands]]
 * [[BLN Reporting]]
 * [[BLN Form Manager]]
