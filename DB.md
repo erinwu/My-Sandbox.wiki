@@ -179,7 +179,7 @@ This is the normal way to create a query builder instance if the queryBuilder cl
 
 # QC nightly refresh
 
-    * https://bitbucket.org/coursepark/bln-util-server/src/a224f99715c0e636ad7ffb826bcf945a15018330/docker-compose.yml?at=master&fileviewer=file-view-default around line 183 `qc-content-sync:`
+    * https://bitbucket.org/coursepark/bln-cluster-kube/pull-requests/315/re-enable-qc-databases-nightly-refresh-as/diff
 
 ## Tools
 
