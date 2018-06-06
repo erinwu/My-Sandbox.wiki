@@ -177,9 +177,15 @@ This is the normal way to create a query builder instance if the queryBuilder cl
     VALUES (464, CRYPT('tennis', GEN_SALT('bf', 10)))
     ;
 
+# get QC Database link
+    * bln-cluster-kube
+    * util/secret.js get qc api-v1 DATABASE_URL
+
 # QC nightly refresh
 
     * https://bitbucket.org/coursepark/bln-cluster-kube/pull-requests/315/re-enable-qc-databases-nightly-refresh-as/diff
+    * git log -p -G suspend environments/qc/db-core-pg-restore.yaml (check db refresh enable/disable)
+
 
 ## Tools
 
