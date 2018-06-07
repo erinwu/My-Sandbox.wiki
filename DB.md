@@ -27,19 +27,27 @@
 ## create tests/schemas/pgsql.sql
     :> sudo -u postgres pg_dump --schema-only coursepark | sed 's/CREATE TABLE /CREATE UNLOGGED TABLE /' | sed 's/START WITH 1/START WITH 10000/' | perl -i -p -e 's/GRANT SELECT ON TABLE cp_email TO ro;\n//' > tests/schemas/pgsql.sql
 
-## Re-install DB on VM **(New)**
+## BUILD a new 9.6 LOCAL postgres
+```docker run --name bln-postgres -p 5432:5432 -e POSTGRES_USER=core -e POSTGRES_DB=core -e POSTGRES_PASSWORD=password -d bluedrop360/postgres-init:9.6-postgis```
 
-## Role and Permisson**
+## BUILD a new 9.6 TEST postgres
+```docker run --name bln-api-postgres-test -p 5434:5432 -e POSTGRES_USER=blnapi -e POSTGRES_DB=blnapi -e POSTGRES_PASSWORD=blnapi -d bluedrop360/postgres-init:9.6-postgis```
 
-`CREATE ROLE "testRole" LOGIN PASSWORD 'password';`
-`DO $$`
-`BEGIN`
-    `IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'testRole') THEN`
-        `GRANT ALL ON SCHEMA "svhec" TO "testRole";`
-		`GRANT SELECT ON ALL TABLES IN SCHEMA "svhec" TO "testRole";`
-    `END IF;`
-`END`
-`$$;`
+### Report Database ###
+```create report database in datagrip```
+
+## Role and Permisson
+
+```CREATE ROLE "testRole" LOGIN PASSWORD 'password';
+DO $$
+BEGIN
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'testRole') THEN
+        GRANT ALL ON SCHEMA "svhec" TO "testRole";
+		GRANT SELECT ON ALL TABLES IN SCHEMA "svhec" TO "testRole";
+    END IF;
+END
+$$;```
+
 
 ## Script to import DB from one server to another
     def replicate_db(source_host=None, source_db=None, destination_host=None, destination_db=None):
