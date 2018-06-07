@@ -12,18 +12,6 @@
     - https://bitbucket.org/coursepark/bln-api-db/overview
     - run `boot2docker ip` on BAPI window to get the pgadmin host ip
 
-## Add a new column to a table
-
-    0. **use Notepad to edit all sql files**
-    1. db/sql/ (where your sql migrations go for adding the column)
-    2. db/schema/join_tables.yml & db/schema/simple_tables.yml
-    2. tests/schemas/pgsql.sql & tests/schemas/sqlite.sql (add the column in here for unit testing)
-    3. update the entity
-
-## Create backup tables / restore
-    CREATE TABLE cp_user_notification_reference_bak AS SELECT * FROM cp_user_notification_reference;
-    UPDATE cp_notification AS n SET  "desc" = (SELECT "desc" FROM cp_notification_bak b WHERE b.id = n.id)
-
 ## DB migration to local
     (new) fab localvm migrate
     1. cd build/
@@ -40,11 +28,18 @@
     :> sudo -u postgres pg_dump --schema-only coursepark | sed 's/CREATE TABLE /CREATE UNLOGGED TABLE /' | sed 's/START WITH 1/START WITH 10000/' | perl -i -p -e 's/GRANT SELECT ON TABLE cp_email TO ro;\n//' > tests/schemas/pgsql.sql
 
 ## Re-install DB on VM **(New)**
-    - fab localvm clone:source_host=xxx.xx.xxx.xxx,source_database=coursepark,source_user=postgres   
-    - (community DB) fab localvm clone_community:source_host=xxx.xx.xxx.xxx,source_database=community,source_user=postgres
-    - fab development clone_live_database:change_passwords=False
-    - from Staging: fab localvm clone_database:source_host=staging.coursepark.com,source_database=staging_coursepark
-    - from Staging(community DB): fab localvm clone_community_database:source_host=staging.coursepark.com,source_database=community
+
+## Role and Permisson**
+
+`CREATE ROLE "testRole" LOGIN PASSWORD 'password';`
+`DO $$`
+`BEGIN`
+    `IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'testRole') THEN`
+        `GRANT ALL ON SCHEMA "svhec" TO "testRole";`
+		`GRANT SELECT ON ALL TABLES IN SCHEMA "svhec" TO "testRole";`
+    `END IF;`
+`END`
+`$$;`
 
 ## Script to import DB from one server to another
     def replicate_db(source_host=None, source_db=None, destination_host=None, destination_db=None):
