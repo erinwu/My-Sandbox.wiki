@@ -18,15 +18,25 @@
 
 ## Role and Permisson
 
-    CREATE ROLE "testRole" LOGIN PASSWORD 'password';
-    DO $$
-    BEGIN
-        IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'testRole') THEN
-            GRANT ALL ON SCHEMA "svhec" TO "testRole";
-    	    GRANT SELECT ON ALL TABLES IN SCHEMA "svhec" TO "testRole";
-        END IF;
-    END
-    $$;```
+	CREATE ROLE "prod_report_cusw" LOGIN PASSWORD 'password';
+	GRANT ALL ON SCHEMA "svhec" TO "prod_report_svhec5";
+	GRANT SELECT ON ALL TABLES IN SCHEMA "svhec" TO "prod_report_svhec5"
+	
+	DO $$
+	DECLARE
+		orgKey CONSTANT TEXT := 'cusw';
+		roleName CONSTANT TEXT := 'prod_report_' || orgKey;
+	BEGIN
+		IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = roleName) THEN
+		 RAISE notice 'FOUND';
+			EXECUTE 'GRANT ALL ON SCHEMA ' || QUOTE_IDENT(orgKey) || ' TO ' || QUOTE_IDENT(roleName);
+			EXECUTE 'GRANT SELECT ON ALL TABLES IN SCHEMA ' || QUOTE_IDENT(orgKey) || ' TO ' || QUOTE_IDENT(roleName);
+		ELSE
+			RAISE notice 'NOT FOUND';
+		END IF;
+	END
+	$$;
+	;
 
 ## Import CSV to Production
     - ssh erin@xxx.xx.xxx.xxx
